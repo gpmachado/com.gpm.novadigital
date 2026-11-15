@@ -42,8 +42,9 @@ class NovaDigitalSwitch4Gang extends NovaDigitalTuyaDpSwitchBase {
         power_on_behavior:         mode,
         power_on_behavior_current: POWER_ON_LABELS[mode],
       }).catch(err => this.error('setSettings powerOn:', err));
-      // DP.POWER_ON only arrives on power restore - reliable rejoin signal.
-      this._notifyRejoin();
+      // NOT a rejoin signal: the firmware echoes DP14 after every power_on_behavior write
+      // (verified on _TZE200_shkxsgis), so it cannot tell a power cut from a settings save.
+      // Power-cut detection relies on _trackDpBurst only.
       return;
     }
     await this._handleOnOff(dp, value);
