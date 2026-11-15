@@ -3,12 +3,12 @@
 /**
  * App Settings API.
  *
- * Only devices with an AvailabilityManager are returned. Multi-gang drivers
+ * Only devices with an availability manager are returned. Multi-gang drivers
  * install the manager on their main/EP1 device only, producing one row per
  * physical Zigbee node.
  *
  * getAvailabilitySetting/setAvailabilitySetting cover the app-wide on/off switch
- * (see lib/AvailabilityManager.js, "Global switch") - turning it off also
+ * (see lib/availability.js, "Global switch") - turning it off also
  * force-restores every device that is currently unavailable, in the same pass.
  */
 const { AVAILABILITY_ENABLED_SETTING_KEY } = require('./lib/constants');
@@ -144,7 +144,7 @@ module.exports = {
     const enabled = body.enabled;
     homey.settings.set(AVAILABILITY_ENABLED_SETTING_KEY, enabled);
     // Unconditional: the only confirmation in the log that the toggle was received at all
-    // (the gates in AvailabilityManager are silent by design).
+    // (the gates in lib/availability.js are silent by design).
     homey.log(`[Availability] Global switch turned ${enabled ? 'on' : 'off'}`);
 
     // Force-restore every device that is currently unavailable: turning the switch off
