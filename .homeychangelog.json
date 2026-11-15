@@ -16,5 +16,8 @@
   },
   "1.0.5": {
     "en": "Added: an availability on/off switch in the app settings page. Improved: availability detection is simpler and lighter - a device is marked unavailable after 25 minutes of silence or 5 failed commands in a row, and comes back as soon as it talks. Fewer Zigbee messages: on/off reporting every 30 minutes and spaced-out smart plug reporting. Traffic statistics are now kept in memory and start over when the app restarts. Removed: the 'Became available' and 'Became unavailable' flow cards."
+  },
+  "1.0.6": {
+    "en": "Added: the NovaDigital 3 Gang Tuya switch (TPZ-3) with backlight, key vibration and inching settings. Fixed: inching on the 4th gang of the 4-gang ZCL switch was applied to the wrong gang. Fixed: changing Power-On Behavior on the 4-gang switch could fire the 'Reconnected after power cut' flow, and that flow no longer fires right after an app restart. Improved: a command that times out now counts as a failed command for availability, and a device that comes back online is no longer marked offline again on the next check. Devices with a clock now get the Homey time zone. Lighter logging and updated Zigbee libraries."
   }
 }
