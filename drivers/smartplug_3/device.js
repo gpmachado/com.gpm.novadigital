@@ -59,9 +59,8 @@ class SmartPlug3Device extends SmartPlugBase {
    * a small LED load), while rmsCurrent may remain zero. Using V x A would
    * therefore overwrite valid power reports with 0 W.
    */
-  async _loadSettings() {
-    await super._loadSettings();
-    this._calcPower = false;
+  get usesActivePower() {
+    return true;
   }
 
   async _safeSetupAttributeReporting() {

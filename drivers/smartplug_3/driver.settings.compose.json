@@ -205,23 +205,6 @@
         "min": 0.1,
         "max": 2,
         "step": 0.01
-      },
-      {
-        "id": "calcPower",
-        "type": "checkbox",
-        "label": {
-          "en": "Calculate power from V × A",
-          "de": "Leistung aus V × A berechnen",
-          "es": "Calcular potencia a partir de V × A",
-          "it": "Calcola la potenza da V × A"
-        },
-        "hint": {
-          "en": "Disabled for this model because it reports active power directly while current may remain zero.",
-          "de": "Für dieses Modell deaktiviert, da es die Wirkleistung direkt meldet, während der Strom bei null bleiben kann.",
-          "es": "Desactivado para este modelo porque informa la potencia activa directamente mientras la corriente puede permanecer en cero.",
-          "it": "Disabilitato per questo modello perché riporta direttamente la potenza attiva mentre la corrente può rimanere a zero."
-        },
-        "value": false
       }
     ]
   }

@@ -27,50 +27,9 @@ class SmartPlug2Device extends SmartPlugBase {
     return 'SP2';
   }
 
-  /**
-   * Keep the standard on/off reporting and replace only this variant's noisy
-   * electrical reporting.
-   */
-  async _safeSetupAttributeReporting() {
-    await super._safeSetupAttributeReporting();
-
-    const endpoint = this.zclNode.endpoints[1];
-
-    try {
-      await endpoint.clusters.electricalMeasurement.configureReporting({
-        activePower: REDUCED_REPORTING.activePower,
-        rmsCurrent: REDUCED_REPORTING.rmsCurrent,
-        rmsVoltage: REDUCED_REPORTING.rmsVoltage,
-      });
-      this.log(
-        `[${this.logTag} reporting] electricalMeasurement configure accepted: `
-        + JSON.stringify({
-          activePower: REDUCED_REPORTING.activePower,
-          rmsCurrent: REDUCED_REPORTING.rmsCurrent,
-          rmsVoltage: REDUCED_REPORTING.rmsVoltage,
-        }),
-      );
-    } catch (err) {
-      this.log(
-        `[${this.logTag} reporting] electricalMeasurement configure failed (${err.message})`,
-      );
-    }
-
-    try {
-      await endpoint.clusters.metering.configureReporting({
-        currentSummationDelivered:
-          REDUCED_REPORTING.currentSummationDelivered,
-      });
-      this.log(
-        `[${this.logTag} reporting] metering configure accepted: `
-        + JSON.stringify({
-          currentSummationDelivered:
-            REDUCED_REPORTING.currentSummationDelivered,
-        }),
-      );
-    } catch (err) {
-      this.log(`[${this.logTag} reporting] metering configure failed (${err.message})`);
-    }
+  /** Applied by SmartPlugBase._safeSetupAttributeReporting, after the shared onOff reporting. */
+  get electricalReporting() {
+    return REDUCED_REPORTING;
   }
 }
 
