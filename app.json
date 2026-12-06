@@ -5552,6 +5552,12 @@
                 "es": "Factor de corrección de potencia",
                 "it": "Fattore di correzione della potenza"
               },
+              "hint": {
+                "en": "Multiply reported active power by this value. Use 1.0 for no correction.",
+                "de": "Multipliziere die gemeldete Wirkleistung mit diesem Wert. Verwende 1.0 für keine Korrektur.",
+                "es": "Multiplica la potencia activa informada por este valor. Usa 1.0 para no aplicar corrección.",
+                "it": "Moltiplica la potenza attiva riportata per questo valore. Usa 1.0 per nessuna correzione."
+              },
               "value": 1,
               "min": 0.1,
               "max": 2,
