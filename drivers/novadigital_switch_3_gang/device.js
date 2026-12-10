@@ -167,7 +167,7 @@ class novadigital_switch_3gang extends TuyaZclBase {
           const siblings = this._getNodeDevices().filter(d => !d._isMainDevice);
           await this.zclNode.endpoints[1].clusters.onOff
             .setGlobalPowerOnState(value)
-            .catch(err => this.error('Write powerOnStateGlobal:', err));
+            .catch(err => { this.error('Write powerOnStateGlobal:', err); throw err; });
           setImmediate(() => {
             this.setSettings({
               power_on_global_current: label,

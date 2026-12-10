@@ -112,7 +112,7 @@ class novadigital_switch_1gang extends TuyaZclBase {
         case 'power_on_behavior_global':
           await this.zclNode.endpoints[1].clusters.onOff
             .setGlobalPowerOnState(value)
-            .catch(err => this.error('Write powerOnStateGlobal:', err));
+            .catch(err => { this.error('Write powerOnStateGlobal:', err); throw err; });
           setImmediate(() => this.setSettings({ power_on_current_global: POWER_ON_DISPLAY[value] || value }).catch(() => {}));
           break;
 
