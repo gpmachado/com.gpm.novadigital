@@ -14,7 +14,6 @@ class novadigital_switch_2gang extends TuyaZclBase {
 
   async onNodeInit({ zclNode }) {
 
-    this.printNode();
     try { if (zclNode.endpoints[1]?.clusters?.basic) zclNode.endpoints[1].bind('basic', new BasicSilentBoundCluster()); } catch {}
     this._bindTimeServerCluster(zclNode);
 

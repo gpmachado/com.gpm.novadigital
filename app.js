@@ -1,8 +1,9 @@
 'use strict';
 
 const Homey = require('homey');
-const { Cluster, debug } = require('zigbee-clusters');
+const { Cluster } = require('zigbee-clusters');
 const { ZCL_DEBUG } = require('./lib/constants');
+const { setupZclDebug } = require('./lib/zclDebug');
 const TuyaE000Cluster = require('./lib/TuyaE000Cluster');
 const TuyaPowerOnStateCluster = require('./lib/TuyaPowerOnStateCluster');
 const TuyaSpecificCluster = require('./lib/TuyaSpecificCluster');
@@ -12,7 +13,7 @@ module.exports = class NovaDigitalApp extends Homey.App {
 
   async onInit() {
     // Flip ZCL_DEBUG in lib/constants.js for verbose ZCL frame logging.
-    debug(ZCL_DEBUG);
+    setupZclDebug(ZCL_DEBUG);
 
     // Must run before any ZigBeeDevice initialises - ExtendedOnOffCluster overrides
     // the stock OnOff cluster (ID 6) so powerOnStateGlobal/indicatorMode/childLock

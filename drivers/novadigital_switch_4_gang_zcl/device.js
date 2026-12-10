@@ -27,7 +27,6 @@ class novadigital_switch_4gang_zcl extends TuyaZclBase {
 
   async onNodeInit({ zclNode }) {
 
-    this.printNode();
 
     // -- Gang identity -------------------------------------------------------
     const { subDeviceId } = this.getData();

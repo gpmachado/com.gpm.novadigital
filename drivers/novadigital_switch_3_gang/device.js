@@ -13,7 +13,6 @@ class novadigital_switch_3gang extends TuyaZclBase {
 
   async onNodeInit({ zclNode }) {
 
-    this.printNode();
 
     // -- Gang identity -------------------------------------------------------
     const { subDeviceId } = this.getData();
