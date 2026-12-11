@@ -8,3 +8,4 @@ Logs/
 CONTRIBUTING.md
 CODE_OF_CONDUCT.md
 eslint.config.js
+test/
