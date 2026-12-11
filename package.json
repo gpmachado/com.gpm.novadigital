@@ -1,6 +1,6 @@
 {
   "name": "com.gpm.novadigital",
-  "version": "1.0.9",
+  "version": "1.0.8",
   "main": "app.js",
   "license": "MIT",
   "scripts": {
