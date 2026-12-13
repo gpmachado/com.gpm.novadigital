@@ -1,0 +1,17 @@
+{
+  "id": "inching_enabled",
+  "type": "checkbox",
+  "value": false,
+  "label": {
+    "en": "Inching (auto-off)",
+    "es": "Inching (apagado auto)",
+    "it": "Inching (spegnimento auto)",
+    "de": "Inching (Auto-Aus)"
+  },
+  "hint": {
+    "en": "Each time this switch turns on, it auto-turns-off after the delay below (pulse/doorbell). Persists across power cuts.",
+    "es": "Cada vez que se enciende, se apaga solo tras el retardo de abajo (pulso/timbre). Persiste tras cortes de energía.",
+    "it": "Ogni volta che si accende, si spegne da solo dopo il ritardo sotto (impulso/campanello). Persiste dopo interruzioni di corrente.",
+    "de": "Bei jedem Einschalten schaltet sich der Schalter nach der Verzögerung unten automatisch aus (Impuls/Klingel). Bleibt nach Stromausfall erhalten."
+  }
+}

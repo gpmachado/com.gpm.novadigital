@@ -1,0 +1,11 @@
+{
+  "id": "power_on_gang4_current",
+  "type": "label",
+  "label": {
+    "en": "Power-On Gang 4 (current)",
+    "es": "Encendido grupo 4 (actual)",
+    "it": "Accensione gruppo 4 (attuale)",
+    "de": "Einschalten Gruppe 4 (aktuell)"
+  },
+  "value": "-"
+}
