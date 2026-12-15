@@ -4,5 +4,19 @@
       "$extends": "device_rejoined",
       "$id": "novadigital_switch_4_gang_zcl_device_rejoined"
     }
+  ],
+  "actions": [
+    {
+      "$extends": "set_backlight",
+      "$id": "novadigital_switch_4_gang_zcl_set_backlight",
+      "$filter": "capabilities=is_availability"
+    }
+  ],
+  "conditions": [
+    {
+      "$extends": "backlight_is_on",
+      "$id": "novadigital_switch_4_gang_zcl_backlight_is_on",
+      "$filter": "capabilities=is_availability"
+    }
   ]
 }
