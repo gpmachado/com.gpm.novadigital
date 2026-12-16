@@ -28,5 +28,8 @@
   },
   "1.1.1": {
     "en": "New languages: Norwegian and Korean. The app description is now translated, and several Spanish, Italian and German texts were corrected. Zigbee Traffic page: a multi-gang switch now shows as one row instead of one row per gang, and the footnote now says correctly that the statistics start over when the app restarts."
+  },
+  "1.1.2": {
+    "en": "Fixed: the app crashed at startup in v1.1.1 because a required library was missing from the package. Switches: at app start, the reporting setup is now sent to each gang with a short pause, so multi-gang switches no longer time out on the second gang."
   }
 }
