@@ -4,7 +4,9 @@
     "en": "NovaDigital Switch 1 Gang",
     "es": "Interruptor NovaDigital 1 canal",
     "it": "Interruttore NovaDigital 1 canale",
-    "de": "NovaDigital Schalter 1-fach"
+    "de": "NovaDigital Schalter 1-fach",
+    "no": "NovaDigital bryter 1-kanals",
+    "ko": "NovaDigital 스위치 1구"
   },
   "class": "socket",
   "capabilities": [
@@ -77,7 +79,9 @@
         "en": "Hold the setup button 5s until LED blinks.",
         "es": "Mantén el botón de configuración 5 s hasta que el LED parpadee.",
         "it": "Tieni premuto il pulsante di configurazione per 5 s fino a quando il LED lampeggia.",
-        "de": "Halte die Setup-Taste 5 s gedrückt, bis die LED blinkt."
+        "de": "Halte die Setup-Taste 5 s gedrückt, bis die LED blinkt.",
+        "no": "Hold oppsettknappen inne i 5 s til LED-en blinker.",
+        "ko": "LED가 깜박일 때까지 설정 버튼을 5초간 누르세요."
       }
     }
   },

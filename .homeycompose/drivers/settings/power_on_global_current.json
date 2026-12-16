@@ -5,7 +5,9 @@
     "en": "Power-On Global (current)",
     "es": "Encendido global (actual)",
     "it": "Accensione globale (attuale)",
-    "de": "Globales Einschalten (aktuell)"
+    "de": "Globales Einschalten (aktuell)",
+    "no": "Oppstart global (nåværende)",
+    "ko": "전체 전원 켜짐 동작 (현재)"
   },
   "value": "-"
 }

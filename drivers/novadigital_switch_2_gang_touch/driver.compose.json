@@ -4,7 +4,9 @@
     "en": "NovaDigital Switch 2 Gang Touch",
     "es": "Interruptor NovaDigital 2 canales Touch",
     "it": "Interruttore NovaDigital 2 canali Touch",
-    "de": "NovaDigital Schalter 2-fach Touch"
+    "de": "NovaDigital Schalter 2-fach Touch",
+    "no": "NovaDigital bryter 2-kanals berøring",
+    "ko": "NovaDigital 스위치 2구 터치"
   },
   "class": "socket",
   "capabilities": [
@@ -96,7 +98,9 @@
         "en": "Hold the setup button 5s until LED blinks. Two tiles will be created.",
         "es": "Mantén el botón de configuración 5 s hasta que el LED parpadee. Se crearán dos mosaicos.",
         "it": "Tieni premuto il pulsante di configurazione per 5 s fino a quando il LED lampeggia. Verranno creati due riquadri.",
-        "de": "Halte die Setup-Taste 5 s gedrückt, bis die LED blinkt. Es werden zwei Kacheln erstellt."
+        "de": "Halte die Setup-Taste 5 s gedrückt, bis die LED blinkt. Es werden zwei Kacheln erstellt.",
+        "no": "Hold oppsettknappen inne i 5 s til LED-en blinker. To fliser blir opprettet.",
+        "ko": "LED가 깜박일 때까지 설정 버튼을 5초간 누르세요. 타일 2개가 생성됩니다."
       }
     },
     "devices": {
@@ -109,7 +113,9 @@
           "en": "NovaDigital 2 Gang - Switch 2",
           "es": "NovaDigital 2 canales - Interruptor 2",
           "it": "NovaDigital 2 canali - Interruttore 2",
-          "de": "NovaDigital 2-fach - Schalter 2"
+          "de": "NovaDigital 2-fach - Schalter 2",
+          "no": "NovaDigital 2-kanals - Bryter 2",
+          "ko": "NovaDigital 2구 - 스위치 2"
         },
         "energy": {
           "approximation": {

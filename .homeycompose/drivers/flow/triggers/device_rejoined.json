@@ -3,12 +3,16 @@
     "en": "Reconnected after power cut",
     "de": "Nach Stromausfall wieder verbunden",
     "es": "Reconectado tras un corte de energía",
-    "it": "Riconnesso dopo un'interruzione di corrente"
+    "it": "Riconnesso dopo un'interruzione di corrente",
+    "no": "Koblet til igjen etter strømbrudd",
+    "ko": "정전 후 재연결됨"
   },
   "hint": {
     "en": "Fires when this device reconnects to the Zigbee network after a power cut.",
     "de": "Wird ausgelöst, wenn sich dieses Gerät nach einem Stromausfall erneut mit dem Zigbee-Netzwerk verbindet.",
     "es": "Se activa cuando este dispositivo se reconecta a la red Zigbee tras un corte de energía.",
-    "it": "Si attiva quando questo dispositivo si riconnette alla rete Zigbee dopo un'interruzione di corrente."
+    "it": "Si attiva quando questo dispositivo si riconnette alla rete Zigbee dopo un'interruzione di corrente.",
+    "no": "Utløses når denne enheten kobler seg til Zigbee-nettverket igjen etter et strømbrudd.",
+    "ko": "정전 후 이 기기가 Zigbee 네트워크에 다시 연결되면 실행됩니다."
   }
 }

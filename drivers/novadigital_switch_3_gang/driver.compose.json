@@ -4,7 +4,9 @@
     "en": "NovaDigital Switch 3 Gang",
     "es": "Interruptor NovaDigital 3 canales",
     "it": "Interruttore NovaDigital 3 canali",
-    "de": "NovaDigital Schalter 3-fach"
+    "de": "NovaDigital Schalter 3-fach",
+    "no": "NovaDigital bryter 3-kanals",
+    "ko": "NovaDigital 스위치 3구"
   },
   "class": "socket",
   "capabilities": [
@@ -122,7 +124,9 @@
         "en": "Hold the setup button 5s until LED blinks. Three tiles will be created.",
         "es": "Mantén el botón de configuración 5 s hasta que el LED parpadee. Se crearán tres mosaicos.",
         "it": "Tieni premuto il pulsante di configurazione per 5 s fino a quando il LED lampeggia. Verranno creati tre riquadri.",
-        "de": "Halte die Setup-Taste 5 s gedrückt, bis die LED blinkt. Es werden drei Kacheln erstellt."
+        "de": "Halte die Setup-Taste 5 s gedrückt, bis die LED blinkt. Es werden drei Kacheln erstellt.",
+        "no": "Hold oppsettknappen inne i 5 s til LED-en blinker. Tre fliser blir opprettet.",
+        "ko": "LED가 깜박일 때까지 설정 버튼을 5초간 누르세요. 타일 3개가 생성됩니다."
       }
     },
     "devices": {
@@ -135,7 +139,9 @@
           "en": "NovaDigital 3 Gang - Switch 2",
           "es": "NovaDigital 3 canales - Interruptor 2",
           "it": "NovaDigital 3 canali - Interruttore 2",
-          "de": "NovaDigital 3-fach - Schalter 2"
+          "de": "NovaDigital 3-fach - Schalter 2",
+          "no": "NovaDigital 3-kanals - Bryter 2",
+          "ko": "NovaDigital 3구 - 스위치 2"
         },
         "energy": {
           "approximation": {
@@ -170,7 +176,9 @@
           "en": "NovaDigital 3 Gang - Switch 3",
           "es": "NovaDigital 3 canales - Interruptor 3",
           "it": "NovaDigital 3 canali - Interruttore 3",
-          "de": "NovaDigital 3-fach - Schalter 3"
+          "de": "NovaDigital 3-fach - Schalter 3",
+          "no": "NovaDigital 3-kanals - Bryter 3",
+          "ko": "NovaDigital 3구 - 스위치 3"
         },
         "energy": {
           "approximation": {

@@ -5,13 +5,17 @@
     "en": "Switch Mode",
     "es": "Modo del interruptor",
     "it": "Modalità interruttore",
-    "de": "Schaltmodus"
+    "de": "Schaltmodus",
+    "no": "Brytermodus",
+    "ko": "스위치 모드"
   },
   "hint": {
     "en": "Physical button behavior. In Momentary mode, holding the button for several seconds puts the switch in pairing mode: it leaves Homey and must be paired again.",
     "es": "Comportamiento del botón físico. En modo momentáneo, mantener el botón pulsado varios segundos pone el interruptor en modo de emparejamiento: sale de Homey y hay que emparejarlo de nuevo.",
     "it": "Comportamento del pulsante fisico. In modalità momentanea, tenere premuto il pulsante per alcuni secondi mette l'interruttore in modalità di abbinamento: esce da Homey e va abbinato di nuovo.",
-    "de": "Verhalten der physischen Taste. Im Momentan-Modus versetzt langes Drücken der Taste (einige Sekunden) den Schalter in den Kopplungsmodus: Er verlässt Homey und muss neu gekoppelt werden."
+    "de": "Verhalten der physischen Taste. Im Momentan-Modus versetzt langes Drücken der Taste (einige Sekunden) den Schalter in den Kopplungsmodus: Er verlässt Homey und muss neu gekoppelt werden.",
+    "no": "Oppførsel for den fysiske knappen. I momentan modus settes bryteren i paringsmodus hvis knappen holdes inne i flere sekunder: den forlater Homey og må pares på nytt.",
+    "ko": "물리 버튼 동작. 모멘터리 모드에서 버튼을 몇 초간 누르고 있으면 스위치가 페어링 모드로 전환됩니다: Homey에서 연결이 해제되어 다시 페어링해야 합니다."
   },
   "value": "toggle",
   "values": [
@@ -21,7 +25,9 @@
         "en": "Toggle (Standard)",
         "es": "Alternante (estándar)",
         "it": "Alternante (standard)",
-        "de": "Umschalten (Standard)"
+        "de": "Umschalten (Standard)",
+        "no": "Veksle (standard)",
+        "ko": "토글 (표준)"
       }
     },
     {
@@ -30,7 +36,9 @@
         "en": "Momentary (Pulse)",
         "es": "Momentáneo (pulso)",
         "it": "Momentaneo (impulso)",
-        "de": "Momentan (Impuls)"
+        "de": "Momentan (Impuls)",
+        "no": "Momentan (puls)",
+        "ko": "모멘터리 (펄스)"
       }
     }
   ]

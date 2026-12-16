@@ -5,7 +5,9 @@
     "en": "Power-On Behavior (All Gangs)",
     "es": "Comportamiento al encender (todos los grupos)",
     "it": "Comportamento all'accensione (tutti i gruppi)",
-    "de": "Einschaltverhalten (alle Gruppen)"
+    "de": "Einschaltverhalten (alle Gruppen)",
+    "no": "Oppførsel ved oppstart (alle kanaler)",
+    "ko": "전원 켜짐 동작 (전체)"
   },
   "value": "lastState",
   "values": [
@@ -15,7 +17,9 @@
         "en": "Always On",
         "es": "Siempre encendido",
         "it": "Sempre acceso",
-        "de": "Immer ein"
+        "de": "Immer ein",
+        "no": "Alltid på",
+        "ko": "항상 켜짐"
       }
     },
     {
@@ -24,7 +28,9 @@
         "en": "Always Off",
         "es": "Siempre apagado",
         "it": "Sempre spento",
-        "de": "Immer aus"
+        "de": "Immer aus",
+        "no": "Alltid av",
+        "ko": "항상 꺼짐"
       }
     },
     {
@@ -33,7 +39,9 @@
         "en": "Last State",
         "es": "Último estado",
         "it": "Ultimo stato",
-        "de": "Letzter Zustand"
+        "de": "Letzter Zustand",
+        "no": "Siste tilstand",
+        "ko": "마지막 상태"
       }
     }
   ]

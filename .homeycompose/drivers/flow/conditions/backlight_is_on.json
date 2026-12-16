@@ -3,12 +3,16 @@
     "en": "Backlight is on",
     "es": "La retroiluminación está encendida",
     "it": "La retroilluminazione è accesa",
-    "de": "Hintergrundbeleuchtung ist an"
+    "de": "Hintergrundbeleuchtung ist an",
+    "no": "Bakgrunnslyset er på",
+    "ko": "백라이트가 켜져 있음"
   },
   "hint": {
     "en": "True when the device's physical backlight is currently on",
     "es": "Verdadero cuando la retroiluminación física del dispositivo está encendida",
     "it": "Vero quando la retroilluminazione fisica del dispositivo è attualmente accesa",
-    "de": "Wahr, wenn die physische Hintergrundbeleuchtung des Geräts aktuell an ist"
+    "de": "Wahr, wenn die physische Hintergrundbeleuchtung des Geräts aktuell an ist",
+    "no": "Sant når det fysiske bakgrunnslyset på enheten er på",
+    "ko": "기기의 물리적 백라이트가 현재 켜져 있으면 참"
   }
 }

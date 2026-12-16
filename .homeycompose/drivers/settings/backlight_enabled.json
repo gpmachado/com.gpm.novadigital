@@ -5,13 +5,17 @@
     "en": "LED Backlight",
     "es": "Retroiluminación LED",
     "it": "Retroilluminazione LED",
-    "de": "LED-Hintergrundbeleuchtung"
+    "de": "LED-Hintergrundbeleuchtung",
+    "no": "LED-bakgrunnslys",
+    "ko": "LED 백라이트"
   },
   "hint": {
     "en": "Status LED on physical buttons. If disabled, it will automatically stay OFF after a power failure.",
     "es": "LED de estado en los botones físicos. Si está desactivado, permanecerá APAGADO automáticamente tras un corte de luz.",
     "it": "LED di stato sui pulsanti fisici. Se disabilitato, rimarrà SPENTO automaticamente dopo un'interruzione di corrente.",
-    "de": "Status-LED an den physischen Tasten. Wenn deaktiviert, bleibt sie nach einem Stromausfall automatisch AUS."
+    "de": "Status-LED an den physischen Tasten. Wenn deaktiviert, bleibt sie nach einem Stromausfall automatisch AUS.",
+    "no": "Status-LED på de fysiske knappene. Hvis den er deaktivert, forblir den automatisk AV etter et strømbrudd.",
+    "ko": "물리 버튼의 상태 LED. 비활성화하면 정전 후에도 자동으로 꺼진 상태를 유지합니다."
   },
   "value": true
 }

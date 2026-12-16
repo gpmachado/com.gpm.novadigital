@@ -4,7 +4,9 @@
     "en": "NovaDigital Switch 4 Gang ZCL",
     "es": "Interruptor NovaDigital 4 canales ZCL ZCL",
     "it": "Interruttore NovaDigital 4 canali",
-    "de": "NovaDigital Schalter 4-fach"
+    "de": "NovaDigital Schalter 4-fach",
+    "no": "NovaDigital bryter 4-kanals ZCL",
+    "ko": "NovaDigital 스위치 4구 ZCL"
   },
   "class": "socket",
   "capabilities": [
@@ -132,7 +134,9 @@
         "en": "Hold the setup button 5s until LED blinks. Four tiles will be created.",
         "es": "Mantén el botón de configuración 5 s hasta que el LED parpadee. Se crearán cuatro mosaicos.",
         "it": "Tieni premuto il pulsante di configurazione per 5 s fino a quando il LED lampeggia. Verranno creati quattro riquadri.",
-        "de": "Halte die Setup-Taste 5 s gedrückt, bis die LED blinkt. Es werden vier Kacheln erstellt."
+        "de": "Halte die Setup-Taste 5 s gedrückt, bis die LED blinkt. Es werden vier Kacheln erstellt.",
+        "no": "Hold oppsettknappen inne i 5 s til LED-en blinker. Fire fliser blir opprettet.",
+        "ko": "LED가 깜박일 때까지 설정 버튼을 5초간 누르세요. 타일 4개가 생성됩니다."
       }
     },
     "devices": {
@@ -145,7 +149,9 @@
           "en": "NovaDigital 4 Gang ZCL - Switch 2",
           "es": "NovaDigital 4 canales ZCL - Interruptor 2",
           "it": "NovaDigital 4 canali - Interruttore 2",
-          "de": "NovaDigital 4-fach - Schalter 2"
+          "de": "NovaDigital 4-fach - Schalter 2",
+          "no": "NovaDigital 4-kanals ZCL - Bryter 2",
+          "ko": "NovaDigital 4구 ZCL - 스위치 2"
         },
         "energy": {
           "approximation": {
@@ -180,7 +186,9 @@
           "en": "NovaDigital 4 Gang ZCL - Switch 3",
           "es": "NovaDigital 4 canales ZCL - Interruptor 3",
           "it": "NovaDigital 4 canali - Interruttore 3",
-          "de": "NovaDigital 4-fach - Schalter 3"
+          "de": "NovaDigital 4-fach - Schalter 3",
+          "no": "NovaDigital 4-kanals ZCL - Bryter 3",
+          "ko": "NovaDigital 4구 ZCL - 스위치 3"
         },
         "energy": {
           "approximation": {
@@ -215,7 +223,9 @@
           "en": "NovaDigital 4 Gang ZCL - Switch 4",
           "es": "NovaDigital 4 canales ZCL - Interruptor 4",
           "it": "NovaDigital 4 canali - Interruttore 4",
-          "de": "NovaDigital 4-fach - Schalter 4"
+          "de": "NovaDigital 4-fach - Schalter 4",
+          "no": "NovaDigital 4-kanals ZCL - Bryter 4",
+          "ko": "NovaDigital 4구 ZCL - 스위치 4"
         },
         "energy": {
           "approximation": {

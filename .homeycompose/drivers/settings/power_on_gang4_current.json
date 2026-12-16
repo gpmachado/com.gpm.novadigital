@@ -5,7 +5,9 @@
     "en": "Power-On Gang 4 (current)",
     "es": "Encendido grupo 4 (actual)",
     "it": "Accensione gruppo 4 (attuale)",
-    "de": "Einschalten Gruppe 4 (aktuell)"
+    "de": "Einschalten Gruppe 4 (aktuell)",
+    "no": "Oppstart kanal 4 (nåværende)",
+    "ko": "4구 전원 켜짐 동작 (현재)"
   },
   "value": "-"
 }

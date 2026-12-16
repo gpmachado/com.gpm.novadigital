@@ -4,7 +4,9 @@
     "en": "NovaDigital Switch 3 Gang Tuya",
     "es": "Interruptor NovaDigital 3 canales Tuya",
     "it": "Interruttore NovaDigital 3 canali Tuya",
-    "de": "NovaDigital Schalter 3-fach Tuya"
+    "de": "NovaDigital Schalter 3-fach Tuya",
+    "no": "NovaDigital bryter 3-kanals Tuya",
+    "ko": "NovaDigital 스위치 3구 Tuya"
   },
   "class": "socket",
   "capabilities": [
@@ -25,13 +27,17 @@
         "en": "Connected Switches",
         "es": "Interruptores conectados",
         "it": "Interruttori collegati",
-        "de": "Verbundene Schalter"
+        "de": "Verbundene Schalter",
+        "no": "Tilkoblede brytere",
+        "ko": "연결된 스위치"
       },
       "hint": {
         "en": "Other switches sharing this physical board",
         "es": "Otros interruptores que comparten esta placa física",
         "it": "Altri interruttori che condividono questa scheda fisica",
-        "de": "Andere Schalter, die diese physische Platine teilen"
+        "de": "Andere Schalter, die diese physische Platine teilen",
+        "no": "Andre brytere på samme fysiske kretskort",
+        "ko": "같은 물리 보드를 공유하는 다른 스위치"
       },
       "value": "-"
     },
@@ -43,13 +49,17 @@
         "en": "Backlight",
         "es": "Retroiluminación",
         "it": "Retroilluminazione",
-        "de": "Hintergrundbeleuchtung"
+        "de": "Hintergrundbeleuchtung",
+        "no": "Bakgrunnslys",
+        "ko": "백라이트"
       },
       "hint": {
         "en": "Turns the backlight of the switch keys on or off.",
         "es": "Enciende o apaga la retroiluminación de las teclas del interruptor.",
         "it": "Accende o spegne la retroilluminazione dei tasti dell'interruttore.",
-        "de": "Schaltet die Hintergrundbeleuchtung der Schaltertasten ein oder aus."
+        "de": "Schaltet die Hintergrundbeleuchtung der Schaltertasten ein oder aus.",
+        "no": "Slår bakgrunnslyset på bryterknappene på eller av.",
+        "ko": "스위치 키의 백라이트를 켜거나 끕니다."
       }
     },
     {
@@ -60,13 +70,17 @@
         "en": "Key vibration",
         "es": "Vibración de la tecla",
         "it": "Vibrazione del tasto",
-        "de": "Tastenvibration"
+        "de": "Tastenvibration",
+        "no": "Tastevibrasjon",
+        "ko": "키 진동"
       },
       "hint": {
         "en": "Strength of the vibration when a key is pressed. Level 0 is the lowest setting of the device.",
         "es": "Intensidad de la vibración al pulsar una tecla. El nivel 0 es el ajuste más bajo del dispositivo.",
         "it": "Intensità della vibrazione quando si preme un tasto. Il livello 0 è l'impostazione più bassa del dispositivo.",
-        "de": "Stärke der Vibration beim Drücken einer Taste. Stufe 0 ist die niedrigste Einstellung des Geräts."
+        "de": "Stärke der Vibration beim Drücken einer Taste. Stufe 0 ist die niedrigste Einstellung des Geräts.",
+        "no": "Styrken på vibrasjonen når en knapp trykkes. Nivå 0 er enhetens laveste innstilling.",
+        "ko": "키를 누를 때의 진동 세기. 레벨 0이 기기의 가장 낮은 설정입니다."
       },
       "values": [
         {
@@ -75,7 +89,9 @@
             "en": "Level 0",
             "es": "Nivel 0",
             "it": "Livello 0",
-            "de": "Stufe 0"
+            "de": "Stufe 0",
+            "no": "Nivå 0",
+            "ko": "레벨 0"
           }
         },
         {
@@ -84,7 +100,9 @@
             "en": "Level 1",
             "es": "Nivel 1",
             "it": "Livello 1",
-            "de": "Stufe 1"
+            "de": "Stufe 1",
+            "no": "Nivå 1",
+            "ko": "레벨 1"
           }
         },
         {
@@ -93,7 +111,9 @@
             "en": "Level 2",
             "es": "Nivel 2",
             "it": "Livello 2",
-            "de": "Stufe 2"
+            "de": "Stufe 2",
+            "no": "Nivå 2",
+            "ko": "레벨 2"
           }
         },
         {
@@ -102,7 +122,9 @@
             "en": "Level 3",
             "es": "Nivel 3",
             "it": "Livello 3",
-            "de": "Stufe 3"
+            "de": "Stufe 3",
+            "no": "Nivå 3",
+            "ko": "레벨 3"
           }
         }
       ]
@@ -118,13 +140,17 @@
         "en": "Inching Switch 1",
         "es": "Pulso Interruptor 1",
         "it": "Impulso Interruttore 1",
-        "de": "Impuls Schalter 1"
+        "de": "Impuls Schalter 1",
+        "no": "Inching bryter 1",
+        "ko": "인칭 스위치 1"
       },
       "hint": {
         "en": "Seconds the switch stays on after it is turned on, then it turns off by itself. 0 = off.",
         "es": "Segundos que el interruptor permanece encendido y luego se apaga solo. 0 = desactivado.",
         "it": "Secondi in cui l'interruttore resta acceso, poi si spegne da solo. 0 = disattivato.",
-        "de": "Sekunden, die der Schalter eingeschaltet bleibt, danach schaltet er sich selbst aus. 0 = aus."
+        "de": "Sekunden, die der Schalter eingeschaltet bleibt, danach schaltet er sich selbst aus. 0 = aus.",
+        "no": "Sekunder bryteren forblir på etter at den er slått på, deretter slår den seg av selv. 0 = av.",
+        "ko": "스위치가 켜진 후 켜진 상태로 유지되는 시간(초). 이후 자동으로 꺼집니다. 0 = 끔."
       }
     },
     {
@@ -138,13 +164,17 @@
         "en": "Inching Switch 2",
         "es": "Pulso Interruptor 2",
         "it": "Impulso Interruttore 2",
-        "de": "Impuls Schalter 2"
+        "de": "Impuls Schalter 2",
+        "no": "Inching bryter 2",
+        "ko": "인칭 스위치 2"
       },
       "hint": {
         "en": "Seconds the switch stays on after it is turned on, then it turns off by itself. 0 = off.",
         "es": "Segundos que el interruptor permanece encendido y luego se apaga solo. 0 = desactivado.",
         "it": "Secondi in cui l'interruttore resta acceso, poi si spegne da solo. 0 = disattivato.",
-        "de": "Sekunden, die der Schalter eingeschaltet bleibt, danach schaltet er sich selbst aus. 0 = aus."
+        "de": "Sekunden, die der Schalter eingeschaltet bleibt, danach schaltet er sich selbst aus. 0 = aus.",
+        "no": "Sekunder bryteren forblir på etter at den er slått på, deretter slår den seg av selv. 0 = av.",
+        "ko": "스위치가 켜진 후 켜진 상태로 유지되는 시간(초). 이후 자동으로 꺼집니다. 0 = 끔."
       }
     },
     {
@@ -158,13 +188,17 @@
         "en": "Inching Switch 3",
         "es": "Pulso Interruptor 3",
         "it": "Impulso Interruttore 3",
-        "de": "Impuls Schalter 3"
+        "de": "Impuls Schalter 3",
+        "no": "Inching bryter 3",
+        "ko": "인칭 스위치 3"
       },
       "hint": {
         "en": "Seconds the switch stays on after it is turned on, then it turns off by itself. 0 = off.",
         "es": "Segundos que el interruptor permanece encendido y luego se apaga solo. 0 = desactivado.",
         "it": "Secondi in cui l'interruttore resta acceso, poi si spegne da solo. 0 = disattivato.",
-        "de": "Sekunden, die der Schalter eingeschaltet bleibt, danach schaltet er sich selbst aus. 0 = aus."
+        "de": "Sekunden, die der Schalter eingeschaltet bleibt, danach schaltet er sich selbst aus. 0 = aus.",
+        "no": "Sekunder bryteren forblir på etter at den er slått på, deretter slår den seg av selv. 0 = av.",
+        "ko": "스위치가 켜진 후 켜진 상태로 유지되는 시간(초). 이후 자동으로 꺼집니다. 0 = 끔."
       }
     }
   ],
@@ -199,7 +233,9 @@
           "en": "NovaDigital 3 Gang Tuya - Switch 2",
           "es": "NovaDigital 3 canales Tuya - Interruptor 2",
           "it": "NovaDigital 3 canali Tuya - Interruttore 2",
-          "de": "NovaDigital 3-fach Tuya - Schalter 2"
+          "de": "NovaDigital 3-fach Tuya - Schalter 2",
+          "no": "NovaDigital 3-kanals Tuya - Bryter 2",
+          "ko": "NovaDigital 3구 Tuya - 스위치 2"
         },
         "energy": {
           "approximation": {
@@ -215,13 +251,17 @@
               "en": "Connected Switches",
               "es": "Interruptores conectados",
               "it": "Interruttori collegati",
-              "de": "Verbundene Schalter"
+              "de": "Verbundene Schalter",
+              "no": "Tilkoblede brytere",
+              "ko": "연결된 스위치"
             },
             "hint": {
               "en": "Other switches sharing this physical board",
               "es": "Otros interruptores que comparten esta placa física",
               "it": "Altri interruttori che condividono questa scheda fisica",
-              "de": "Andere Schalter, die diese physische Platine teilen"
+              "de": "Andere Schalter, die diese physische Platine teilen",
+              "no": "Andre brytere på samme fysiske kretskort",
+              "ko": "같은 물리 보드를 공유하는 다른 스위치"
             },
             "value": "-"
           }
@@ -236,7 +276,9 @@
           "en": "NovaDigital 3 Gang Tuya - Switch 3",
           "es": "NovaDigital 3 canales Tuya - Interruptor 3",
           "it": "NovaDigital 3 canali Tuya - Interruttore 3",
-          "de": "NovaDigital 3-fach Tuya - Schalter 3"
+          "de": "NovaDigital 3-fach Tuya - Schalter 3",
+          "no": "NovaDigital 3-kanals Tuya - Bryter 3",
+          "ko": "NovaDigital 3구 Tuya - 스위치 3"
         },
         "energy": {
           "approximation": {
@@ -252,13 +294,17 @@
               "en": "Connected Switches",
               "es": "Interruptores conectados",
               "it": "Interruttori collegati",
-              "de": "Verbundene Schalter"
+              "de": "Verbundene Schalter",
+              "no": "Tilkoblede brytere",
+              "ko": "연결된 스위치"
             },
             "hint": {
               "en": "Other switches sharing this physical board",
               "es": "Otros interruptores que comparten esta placa física",
               "it": "Altri interruttori che condividono questa scheda fisica",
-              "de": "Andere Schalter, die diese physische Platine teilen"
+              "de": "Andere Schalter, die diese physische Platine teilen",
+              "no": "Andre brytere på samme fysiske kretskort",
+              "ko": "같은 물리 보드를 공유하는 다른 스위치"
             },
             "value": "-"
           }
@@ -271,7 +317,9 @@
         "en": "Press and hold the setup button for 5 seconds until the LED starts blinking. Three device tiles will be created, one for each gang.",
         "es": "Mantén pulsado el botón de configuración durante 5 segundos hasta que el LED parpadee. Se crearán tres mosaicos, uno por grupo.",
         "it": "Tieni premuto il pulsante di configurazione per 5 secondi fino a quando il LED inizia a lampeggiare. Verranno creati tre riquadri, uno per ogni gruppo.",
-        "de": "Halte die Setup-Taste 5 Sekunden gedrückt, bis die LED blinkt. Es werden drei Kacheln erstellt, eine pro Gruppe."
+        "de": "Halte die Setup-Taste 5 Sekunden gedrückt, bis die LED blinkt. Es werden drei Kacheln erstellt, eine pro Gruppe.",
+        "no": "Trykk og hold oppsettknappen inne i 5 sekunder til LED-en begynner å blinke. Tre enhetsfliser blir opprettet, én for hver kanal.",
+        "ko": "LED가 깜박이기 시작할 때까지 설정 버튼을 5초간 길게 누르세요. 각 구마다 하나씩, 기기 타일 3개가 생성됩니다."
       }
     }
   },

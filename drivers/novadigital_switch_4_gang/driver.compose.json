@@ -4,7 +4,9 @@
     "en": "NovaDigital Switch 4 Gang",
     "es": "Interruptor NovaDigital 4 canales",
     "it": "Interruttore NovaDigital 4 canali",
-    "de": "NovaDigital Schalter 4-fach"
+    "de": "NovaDigital Schalter 4-fach",
+    "no": "NovaDigital bryter 4-kanals",
+    "ko": "NovaDigital 스위치 4구"
   },
   "class": "socket",
   "capabilities": [
@@ -24,7 +26,9 @@
         "en": "Switch Settings",
         "es": "Configuración del interruptor",
         "it": "Impostazioni interruttore",
-        "de": "Schaltereinstellungen"
+        "de": "Schaltereinstellungen",
+        "no": "Bryterinnstillinger",
+        "ko": "스위치 설정"
       },
       "children": [
         {
@@ -34,13 +38,17 @@
             "en": "Connected Switches",
             "es": "Interruptores conectados",
             "it": "Interruttori collegati",
-            "de": "Verbundene Schalter"
+            "de": "Verbundene Schalter",
+            "no": "Tilkoblede brytere",
+            "ko": "연결된 스위치"
           },
           "hint": {
             "en": "Other switches sharing this physical board",
             "es": "Otros interruptores que comparten esta placa física",
             "it": "Altri interruttori che condividono questa scheda fisica",
-            "de": "Andere Schalter, die diese physische Platine teilen"
+            "de": "Andere Schalter, die diese physische Platine teilen",
+            "no": "Andre brytere på samme fysiske kretskort",
+            "ko": "같은 물리 보드를 공유하는 다른 스위치"
           },
           "value": "-"
         },
@@ -51,13 +59,17 @@
             "en": "Power-On Behavior",
             "es": "Comportamiento al encender",
             "it": "Comportamento all'accensione",
-            "de": "Einschaltverhalten"
+            "de": "Einschaltverhalten",
+            "no": "Oppførsel ved oppstart",
+            "ko": "전원 켜짐 동작"
           },
           "hint": {
             "en": "How switches behave when power returns after an outage.",
             "es": "Cómo se comportan los interruptores cuando vuelve la corriente tras un corte.",
             "it": "Come si comportano gli interruttori quando ritorna la corrente dopo un'interruzione.",
-            "de": "Wie sich die Schalter verhalten, wenn die Stromversorgung nach einem Ausfall zurückkehrt."
+            "de": "Wie sich die Schalter verhalten, wenn die Stromversorgung nach einem Ausfall zurückkehrt.",
+            "no": "Hvordan bryterne oppfører seg når strømmen kommer tilbake etter et strømbrudd.",
+            "ko": "정전 후 전원이 복구되었을 때 스위치의 동작."
           },
           "value": "lastState",
           "values": [
@@ -67,7 +79,9 @@
                 "en": "Always Off",
                 "es": "Siempre apagado",
                 "it": "Sempre spento",
-                "de": "Immer aus"
+                "de": "Immer aus",
+                "no": "Alltid av",
+                "ko": "항상 꺼짐"
               }
             },
             {
@@ -76,7 +90,9 @@
                 "en": "Always On",
                 "es": "Siempre encendido",
                 "it": "Sempre acceso",
-                "de": "Immer ein"
+                "de": "Immer ein",
+                "no": "Alltid på",
+                "ko": "항상 켜짐"
               }
             },
             {
@@ -85,7 +101,9 @@
                 "en": "Last State",
                 "es": "Último estado",
                 "it": "Ultimo stato",
-                "de": "Letzter Zustand"
+                "de": "Letzter Zustand",
+                "no": "Siste tilstand",
+                "ko": "마지막 상태"
               }
             }
           ]
@@ -97,13 +115,17 @@
             "en": "Current (read from device)",
             "es": "Actual (leído del dispositivo)",
             "it": "Attuale (letto dal dispositivo)",
-            "de": "Aktuell (vom Gerät gelesen)"
+            "de": "Aktuell (vom Gerät gelesen)",
+            "no": "Nåværende (lest fra enheten)",
+            "ko": "현재 (기기에서 읽음)"
           },
           "hint": {
             "en": "Last value reported by the device. Updated automatically when the device sends its status.",
             "es": "Último valor notificado por el dispositivo. Se actualiza automáticamente cuando el dispositivo envía su estado.",
             "it": "Ultimo valore segnalato dal dispositivo. Si aggiorna automaticamente quando il dispositivo invia il suo stato.",
-            "de": "Letzter vom Gerät gemeldeter Wert. Wird automatisch aktualisiert, wenn das Gerät seinen Status sendet."
+            "de": "Letzter vom Gerät gemeldeter Wert. Wird automatisch aktualisiert, wenn das Gerät seinen Status sendet.",
+            "no": "Siste verdi rapportert av enheten. Oppdateres automatisk når enheten sender sin status.",
+            "ko": "기기가 보고한 마지막 값. 기기가 상태를 보내면 자동으로 업데이트됩니다."
           },
           "value": "—"
         }
@@ -143,7 +165,9 @@
           "en": "NovaDigital 4 Gang - Switch 2",
           "es": "NovaDigital 4 canales - Interruptor 2",
           "it": "NovaDigital 4 canali - Interruttore 2",
-          "de": "NovaDigital 4-fach - Schalter 2"
+          "de": "NovaDigital 4-fach - Schalter 2",
+          "no": "NovaDigital 4-kanals - Bryter 2",
+          "ko": "NovaDigital 4구 - 스위치 2"
         },
         "energy": {
           "approximation": {
@@ -159,13 +183,17 @@
               "en": "Connected Switches",
               "es": "Interruptores conectados",
               "it": "Interruttori collegati",
-              "de": "Verbundene Schalter"
+              "de": "Verbundene Schalter",
+              "no": "Tilkoblede brytere",
+              "ko": "연결된 스위치"
             },
             "hint": {
               "en": "Other switches sharing this physical board",
               "es": "Otros interruptores que comparten esta placa física",
               "it": "Altri interruttori che condividono questa scheda fisica",
-              "de": "Andere Schalter, die diese physische Platine teilen"
+              "de": "Andere Schalter, die diese physische Platine teilen",
+              "no": "Andre brytere på samme fysiske kretskort",
+              "ko": "같은 물리 보드를 공유하는 다른 스위치"
             },
             "value": "-"
           }
@@ -180,7 +208,9 @@
           "en": "NovaDigital 4 Gang - Switch 3",
           "es": "NovaDigital 4 canales - Interruptor 3",
           "it": "NovaDigital 4 canali - Interruttore 3",
-          "de": "NovaDigital 4-fach - Schalter 3"
+          "de": "NovaDigital 4-fach - Schalter 3",
+          "no": "NovaDigital 4-kanals - Bryter 3",
+          "ko": "NovaDigital 4구 - 스위치 3"
         },
         "energy": {
           "approximation": {
@@ -196,13 +226,17 @@
               "en": "Connected Switches",
               "es": "Interruptores conectados",
               "it": "Interruttori collegati",
-              "de": "Verbundene Schalter"
+              "de": "Verbundene Schalter",
+              "no": "Tilkoblede brytere",
+              "ko": "연결된 스위치"
             },
             "hint": {
               "en": "Other switches sharing this physical board",
               "es": "Otros interruptores que comparten esta placa física",
               "it": "Altri interruttori che condividono questa scheda fisica",
-              "de": "Andere Schalter, die diese physische Platine teilen"
+              "de": "Andere Schalter, die diese physische Platine teilen",
+              "no": "Andre brytere på samme fysiske kretskort",
+              "ko": "같은 물리 보드를 공유하는 다른 스위치"
             },
             "value": "-"
           }
@@ -217,7 +251,9 @@
           "en": "NovaDigital 4 Gang - Switch 4",
           "es": "NovaDigital 4 canales - Interruptor 4",
           "it": "NovaDigital 4 canali - Interruttore 4",
-          "de": "NovaDigital 4-fach - Schalter 4"
+          "de": "NovaDigital 4-fach - Schalter 4",
+          "no": "NovaDigital 4-kanals - Bryter 4",
+          "ko": "NovaDigital 4구 - 스위치 4"
         },
         "energy": {
           "approximation": {
@@ -233,13 +269,17 @@
               "en": "Connected Switches",
               "es": "Interruptores conectados",
               "it": "Interruttori collegati",
-              "de": "Verbundene Schalter"
+              "de": "Verbundene Schalter",
+              "no": "Tilkoblede brytere",
+              "ko": "연결된 스위치"
             },
             "hint": {
               "en": "Other switches sharing this physical board",
               "es": "Otros interruptores que comparten esta placa física",
               "it": "Altri interruttori che condividono questa scheda fisica",
-              "de": "Andere Schalter, die diese physische Platine teilen"
+              "de": "Andere Schalter, die diese physische Platine teilen",
+              "no": "Andre brytere på samme fysiske kretskort",
+              "ko": "같은 물리 보드를 공유하는 다른 스위치"
             },
             "value": "-"
           }
@@ -252,7 +292,9 @@
         "en": "Press and hold the setup button for 5 seconds until the LED starts blinking. Four device tiles will be created, one for each gang.",
         "es": "Mantén pulsado el botón de configuración durante 5 segundos hasta que el LED parpadee. Se crearán cuatro mosaicos, uno por grupo.",
         "it": "Tieni premuto il pulsante di configurazione per 5 secondi fino a quando il LED inizia a lampeggiare. Verranno creati quattro riquadri, uno per ogni gruppo.",
-        "de": "Halte die Setup-Taste 5 Sekunden gedrückt, bis die LED blinkt. Es werden vier Kacheln erstellt, eine pro Gruppe."
+        "de": "Halte die Setup-Taste 5 Sekunden gedrückt, bis die LED blinkt. Es werden vier Kacheln erstellt, eine pro Gruppe.",
+        "no": "Trykk og hold oppsettknappen inne i 5 sekunder til LED-en begynner å blinke. Fire enhetsfliser blir opprettet, én for hver kanal.",
+        "ko": "LED가 깜박이기 시작할 때까지 설정 버튼을 5초간 길게 누르세요. 각 구마다 하나씩, 기기 타일 4개가 생성됩니다."
       }
     }
   },

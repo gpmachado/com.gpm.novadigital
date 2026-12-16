@@ -5,13 +5,17 @@
     "en": "Connected Switches",
     "es": "Interruptores conectados",
     "it": "Interruttori collegati",
-    "de": "Verbundene Schalter"
+    "de": "Verbundene Schalter",
+    "no": "Tilkoblede brytere",
+    "ko": "연결된 스위치"
   },
   "hint": {
     "en": "Other switches sharing this physical board",
     "es": "Otros interruptores que comparten esta placa física",
     "it": "Altri interruttori che condividono questa scheda fisica",
-    "de": "Andere Schalter, die diese physische Platine teilen"
+    "de": "Andere Schalter, die diese physische Platine teilen",
+    "no": "Andre brytere på samme fysiske kretskort",
+    "ko": "같은 물리 보드를 공유하는 다른 스위치"
   },
   "value": "-"
 }

@@ -3,13 +3,17 @@
     "en": "Set backlight",
     "es": "Configurar retroiluminación",
     "it": "Imposta retroilluminazione",
-    "de": "Hintergrundbeleuchtung einstellen"
+    "de": "Hintergrundbeleuchtung einstellen",
+    "no": "Still bakgrunnslys",
+    "ko": "백라이트 설정"
   },
   "titleFormatted": {
     "en": "Turn backlight [[state]]",
     "es": "Poner la retroiluminación en [[state]]",
     "it": "Imposta la retroilluminazione su [[state]]",
-    "de": "Hintergrundbeleuchtung auf [[state]] stellen"
+    "de": "Hintergrundbeleuchtung auf [[state]] stellen",
+    "no": "Slå bakgrunnslyset [[state]]",
+    "ko": "백라이트 [[state]]"
   },
   "args": [
     {
@@ -22,7 +26,9 @@
             "en": "On",
             "es": "Encendida",
             "it": "Accesa",
-            "de": "An"
+            "de": "An",
+            "no": "På",
+            "ko": "켜짐"
           }
         },
         {
@@ -31,7 +37,9 @@
             "en": "Off",
             "es": "Apagada",
             "it": "Spenta",
-            "de": "Aus"
+            "de": "Aus",
+            "no": "Av",
+            "ko": "꺼짐"
           }
         }
       ]

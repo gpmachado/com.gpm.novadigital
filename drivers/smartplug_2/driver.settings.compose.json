@@ -1,12 +1,14 @@
 [
   {
     "type": "group",
-      "label": {
-        "en": "Device control",
-        "de": "Gerätesteuerung",
-        "es": "Control del dispositivo",
-        "it": "Controllo del dispositivo"
-      },
+    "label": {
+      "en": "Device control",
+      "de": "Gerätesteuerung",
+      "es": "Control del dispositivo",
+      "it": "Controllo del dispositivo",
+      "no": "Enhetskontroll",
+      "ko": "기기 제어"
+    },
     "children": [
       {
         "id": "relay_status",
@@ -15,13 +17,17 @@
           "en": "Power-on behavior",
           "de": "Verhalten beim Einschalten",
           "es": "Comportamiento al encender",
-          "it": "Comportamento all'accensione"
+          "it": "Comportamento all'accensione",
+          "no": "Oppførsel ved oppstart",
+          "ko": "전원 켜짐 동작"
         },
         "hint": {
           "en": "State after power is restored.",
           "de": "Zustand nach Wiederherstellung der Stromversorgung.",
           "es": "Estado después de que se restablece la alimentación.",
-          "it": "Stato dopo il ripristino dell'alimentazione."
+          "it": "Stato dopo il ripristino dell'alimentazione.",
+          "no": "Tilstand etter at strømmen er tilbake.",
+          "ko": "전원 복구 후 상태."
         },
         "value": "lastState",
         "values": [
@@ -31,7 +37,9 @@
               "en": "Always Off",
               "de": "Immer aus",
               "es": "Siempre apagado",
-              "it": "Sempre spento"
+              "it": "Sempre spento",
+              "no": "Alltid av",
+              "ko": "항상 꺼짐"
             }
           },
           {
@@ -40,7 +48,9 @@
               "en": "Always On",
               "de": "Immer ein",
               "es": "Siempre encendido",
-              "it": "Sempre acceso"
+              "it": "Sempre acceso",
+              "no": "Alltid på",
+              "ko": "항상 켜짐"
             }
           },
           {
@@ -49,7 +59,9 @@
               "en": "Last State",
               "de": "Letzter Zustand",
               "es": "Último estado",
-              "it": "Ultimo stato"
+              "it": "Ultimo stato",
+              "no": "Siste tilstand",
+              "ko": "마지막 상태"
             }
           }
         ]
@@ -61,7 +73,9 @@
           "en": "Current (read from device)",
           "de": "Aktuell (vom Gerät gelesen)",
           "es": "Actual (leído del dispositivo)",
-          "it": "Attuale (letto dal dispositivo)"
+          "it": "Attuale (letto dal dispositivo)",
+          "no": "Nåværende (lest fra enheten)",
+          "ko": "현재 (기기에서 읽음)"
         },
         "value": "—"
       },
@@ -72,18 +86,22 @@
           "en": "LED indicator",
           "de": "LED-Anzeige",
           "es": "Indicador LED",
-          "it": "Indicatore LED"
+          "it": "Indicatore LED",
+          "no": "LED-indikator",
+          "ko": "LED 표시기"
         },
         "value": "status",
         "values": [
           {
             "id": "off",
-              "label": {
-                "en": "Always off",
-                "de": "Immer aus",
-                "es": "Siempre apagado",
-                "it": "Sempre spento"
-              }
+            "label": {
+              "en": "Always off",
+              "de": "Immer aus",
+              "es": "Siempre apagado",
+              "it": "Sempre spento",
+              "no": "Alltid av",
+              "ko": "항상 꺼짐"
+            }
           },
           {
             "id": "status",
@@ -91,7 +109,9 @@
               "en": "On when powered",
               "de": "Ein bei Strom",
               "es": "Encendido con corriente",
-              "it": "Acceso con corrente"
+              "it": "Acceso con corrente",
+              "no": "På når strømmen er på",
+              "ko": "전원이 켜졌을 때 켜짐"
             }
           },
           {
@@ -100,17 +120,21 @@
               "en": "Off when powered",
               "de": "Aus bei Strom",
               "es": "Apagado con corriente",
-              "it": "Spento con corrente"
+              "it": "Spento con corrente",
+              "no": "Av når strømmen er på",
+              "ko": "전원이 켜졌을 때 꺼짐"
             }
           },
           {
             "id": "on",
-              "label": {
-                "en": "Always on",
-                "de": "Immer ein",
-                "es": "Siempre encendido",
-                "it": "Sempre acceso"
-              }
+            "label": {
+              "en": "Always on",
+              "de": "Immer ein",
+              "es": "Siempre encendido",
+              "it": "Sempre acceso",
+              "no": "Alltid på",
+              "ko": "항상 켜짐"
+            }
           }
         ]
       },
@@ -121,7 +145,9 @@
           "en": "Current (read from device)",
           "de": "Aktuell (vom Gerät gelesen)",
           "es": "Actual (leído del dispositivo)",
-          "it": "Attuale (letto dal dispositivo)"
+          "it": "Attuale (letto dal dispositivo)",
+          "no": "Nåværende (lest fra enheten)",
+          "ko": "현재 (기기에서 읽음)"
         },
         "value": "—"
       },
@@ -132,7 +158,9 @@
           "en": "Child lock",
           "de": "Kindersicherung",
           "es": "Bloqueo infantil",
-          "it": "Blocco bambini"
+          "it": "Blocco bambini",
+          "no": "Barnesikring",
+          "ko": "어린이 잠금"
         },
         "value": false
       }
@@ -140,12 +168,14 @@
   },
   {
     "type": "group",
-      "label": {
-        "en": "Polling",
-        "de": "Abfrage",
-        "es": "Consulta",
-        "it": "Polling"
-      },
+    "label": {
+      "en": "Polling",
+      "de": "Abfrage",
+      "es": "Consulta",
+      "it": "Polling",
+      "no": "Avlesning",
+      "ko": "폴링"
+    },
     "children": [
       {
         "id": "pollInterval",
@@ -154,13 +184,17 @@
           "en": "Polling interval (s)",
           "de": "Abfrageintervall (s)",
           "es": "Intervalo de consulta (s)",
-          "it": "Intervallo di polling (s)"
+          "it": "Intervallo di polling (s)",
+          "no": "Avlesningsintervall (s)",
+          "ko": "폴링 간격 (초)"
         },
         "hint": {
           "en": "Active Homey polling interval. Keep this distinct from passive Zigbee reporting during diagnostics.",
           "de": "Aktives Homey-Abfrageintervall. Trenne dies während der Diagnose von passiven Zigbee-Meldungen.",
           "es": "Intervalo de consulta activa de Homey. Mantenlo distinto del informe pasivo de Zigbee durante el diagnóstico.",
-          "it": "Intervallo di polling attivo di Homey. Tienilo distinto dal reporting Zigbee passivo durante la diagnostica."
+          "it": "Intervallo di polling attivo di Homey. Tienilo distinto dal reporting Zigbee passivo durante la diagnostica.",
+          "no": "Aktivt avlesningsintervall i Homey. Hold dette atskilt fra passiv Zigbee-rapportering under diagnostikk.",
+          "ko": "Homey의 능동 폴링 간격. 진단 중에는 수동 Zigbee 보고와 구분해서 유지하세요."
         },
         "value": 180,
         "min": 60,
@@ -171,12 +205,14 @@
   },
   {
     "type": "group",
-      "label": {
-        "en": "Energy measurement",
-        "de": "Energiemessung",
-        "es": "Medición de energía",
-        "it": "Misurazione dell'energia"
-      },
+    "label": {
+      "en": "Energy measurement",
+      "de": "Energiemessung",
+      "es": "Medición de energía",
+      "it": "Misurazione dell'energia",
+      "no": "Energimåling",
+      "ko": "에너지 측정"
+    },
     "children": [
       {
         "id": "powerFactor",
@@ -185,7 +221,9 @@
           "en": "Power correction factor",
           "de": "Leistungskorrekturfaktor",
           "es": "Factor de corrección de potencia",
-          "it": "Fattore di correzione della potenza"
+          "it": "Fattore di correzione della potenza",
+          "no": "Korreksjonsfaktor for effekt",
+          "ko": "전력 보정 계수"
         },
         "value": 1,
         "min": 0.1,
@@ -199,7 +237,9 @@
           "en": "Energy correction factor",
           "de": "Energiekorrekturfaktor",
           "es": "Factor de corrección de energía",
-          "it": "Fattore di correzione dell'energia"
+          "it": "Fattore di correzione dell'energia",
+          "no": "Korreksjonsfaktor for energi",
+          "ko": "에너지 보정 계수"
         },
         "value": 1,
         "min": 0.1,
@@ -213,7 +253,9 @@
           "en": "Calculate power from V × A",
           "de": "Leistung aus V × A berechnen",
           "es": "Calcular potencia a partir de V × A",
-          "it": "Calcola la potenza da V × A"
+          "it": "Calcola la potenza da V × A",
+          "no": "Beregn effekt fra V × A",
+          "ko": "V × A로 전력 계산"
         },
         "value": true
       }

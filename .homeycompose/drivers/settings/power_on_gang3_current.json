@@ -5,7 +5,9 @@
     "en": "Power-On Gang 3 (current)",
     "es": "Encendido grupo 3 (actual)",
     "it": "Accensione gruppo 3 (attuale)",
-    "de": "Einschalten Gruppe 3 (aktuell)"
+    "de": "Einschalten Gruppe 3 (aktuell)",
+    "no": "Oppstart kanal 3 (nåværende)",
+    "ko": "3구 전원 켜짐 동작 (현재)"
   },
   "value": "-"
 }

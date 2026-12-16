@@ -4,7 +4,9 @@
     "en": "Smart Plug with metering",
     "es": "Enchufe inteligente con medición",
     "it": "Presa smart con misurazione",
-    "de": "Smart Plug mit Messung"
+    "de": "Smart Plug mit Messung",
+    "no": "Smartplugg med måling",
+    "ko": "전력 측정 스마트 플러그"
   },
   "class": "socket",
   "capabilities": [
@@ -23,13 +25,17 @@
         "en": "Reset energy meter",
         "de": "Energiezähler zurücksetzen",
         "es": "Restablecer contador de energía",
-        "it": "Azzera contatore energia"
+        "it": "Azzera contatore energia",
+        "no": "Nullstill energimåler",
+        "ko": "에너지 재설정"
       },
       "desc": {
         "en": "Zeroes the energy total shown by Homey. The device's own lifetime counter is not affected — Homey remembers the current value and subtracts it from future readings.",
         "de": "Setzt den in Homey angezeigten Energiezähler auf null. Der interne Zähler des Geräts bleibt unverändert — Homey merkt sich den aktuellen Wert und zieht ihn von künftigen Messwerten ab.",
         "es": "Pone a cero el total de energía mostrado por Homey. El contador interno del dispositivo no se modifica — Homey recuerda el valor actual y lo resta de las lecturas futuras.",
-        "it": "Azzera il totale energia mostrato da Homey. Il contatore interno del dispositivo non viene modificato — Homey memorizza il valore attuale e lo sottrae dalle letture future."
+        "it": "Azzera il totale energia mostrato da Homey. Il contatore interno del dispositivo non viene modificato — Homey memorizza il valore attuale e lo sottrae dalle letture future.",
+        "no": "Nullstiller energitotalen som vises i Homey. Enhetens egen livstidsteller påvirkes ikke — Homey husker den nåværende verdien og trekker den fra fremtidige avlesninger.",
+        "ko": "Homey에 표시되는 에너지 합계를 0으로 만듭니다. 기기 자체의 누적 카운터는 영향을 받지 않습니다 — Homey가 현재 값을 기억하고 이후 측정값에서 뺍니다."
       }
     }
   },
@@ -70,7 +76,9 @@
         "en": "Press and hold down on/off switch for aprox 5 seconds until the LED blinks rapidly.",
         "es": "Mantén pulsado el interruptor on/off durante aprox. 5 segundos hasta que el LED parpadee rápidamente.",
         "it": "Tieni premuto l'interruttore on/off per circa 5 secondi fino a quando il LED lampeggia rapidamente.",
-        "de": "Halte den Ein/Aus-Schalter ca. 5 Sekunden gedrückt, bis die LED schnell blinkt."
+        "de": "Halte den Ein/Aus-Schalter ca. 5 Sekunden gedrückt, bis die LED schnell blinkt.",
+        "no": "Trykk og hold av/på-knappen inne i ca. 5 sekunder til LED-en blinker raskt.",
+        "ko": "LED가 빠르게 깜박일 때까지 전원 버튼을 약 5초간 누르세요."
       }
     }
   },

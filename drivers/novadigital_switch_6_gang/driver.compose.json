@@ -4,7 +4,9 @@
     "en": "NovaDigital Wall Switch 6 Gang",
     "es": "Interruptor de pared NovaDigital 6 canales",
     "it": "Interruttore a muro NovaDigital 6 canali",
-    "de": "NovaDigital Wandschalter 6-fach"
+    "de": "NovaDigital Wandschalter 6-fach",
+    "no": "NovaDigital veggbryter 6-kanals",
+    "ko": "NovaDigital 벽 스위치 6구"
   },
   "class": "socket",
   "capabilities": [
@@ -25,13 +27,17 @@
         "en": "Connected Switches",
         "es": "Interruptores conectados",
         "it": "Interruttori collegati",
-        "de": "Verbundene Schalter"
+        "de": "Verbundene Schalter",
+        "no": "Tilkoblede brytere",
+        "ko": "연결된 스위치"
       },
       "hint": {
         "en": "Other switches sharing this physical board",
         "es": "Otros interruptores que comparten esta placa física",
         "it": "Altri interruttori che condividono questa scheda fisica",
-        "de": "Andere Schalter, die diese physische Platine teilen"
+        "de": "Andere Schalter, die diese physische Platine teilen",
+        "no": "Andre brytere på samme fysiske kretskort",
+        "ko": "같은 물리 보드를 공유하는 다른 스위치"
       },
       "value": "-"
     }
@@ -68,7 +74,9 @@
           "en": "NovaDigital 6 Gang - Switch 2",
           "es": "NovaDigital 6 canales - Interruptor 2",
           "it": "NovaDigital 6 canali - Interruttore 2",
-          "de": "NovaDigital 6-fach - Schalter 2"
+          "de": "NovaDigital 6-fach - Schalter 2",
+          "no": "NovaDigital 6-kanals - Bryter 2",
+          "ko": "NovaDigital 6구 - 스위치 2"
         },
         "energy": {
           "approximation": {
@@ -84,13 +92,17 @@
               "en": "Connected Switches",
               "es": "Interruptores conectados",
               "it": "Interruttori collegati",
-              "de": "Verbundene Schalter"
+              "de": "Verbundene Schalter",
+              "no": "Tilkoblede brytere",
+              "ko": "연결된 스위치"
             },
             "hint": {
               "en": "Other switches sharing this physical board",
               "es": "Otros interruptores que comparten esta placa física",
               "it": "Altri interruttori che condividono questa scheda fisica",
-              "de": "Andere Schalter, die diese physische Platine teilen"
+              "de": "Andere Schalter, die diese physische Platine teilen",
+              "no": "Andre brytere på samme fysiske kretskort",
+              "ko": "같은 물리 보드를 공유하는 다른 스위치"
             },
             "value": "-"
           }
@@ -105,7 +117,9 @@
           "en": "NovaDigital 6 Gang - Switch 3",
           "es": "NovaDigital 6 canales - Interruptor 3",
           "it": "NovaDigital 6 canali - Interruttore 3",
-          "de": "NovaDigital 6-fach - Schalter 3"
+          "de": "NovaDigital 6-fach - Schalter 3",
+          "no": "NovaDigital 6-kanals - Bryter 3",
+          "ko": "NovaDigital 6구 - 스위치 3"
         },
         "energy": {
           "approximation": {
@@ -121,13 +135,17 @@
               "en": "Connected Switches",
               "es": "Interruptores conectados",
               "it": "Interruttori collegati",
-              "de": "Verbundene Schalter"
+              "de": "Verbundene Schalter",
+              "no": "Tilkoblede brytere",
+              "ko": "연결된 스위치"
             },
             "hint": {
               "en": "Other switches sharing this physical board",
               "es": "Otros interruptores que comparten esta placa física",
               "it": "Altri interruttori che condividono questa scheda fisica",
-              "de": "Andere Schalter, die diese physische Platine teilen"
+              "de": "Andere Schalter, die diese physische Platine teilen",
+              "no": "Andre brytere på samme fysiske kretskort",
+              "ko": "같은 물리 보드를 공유하는 다른 스위치"
             },
             "value": "-"
           }
@@ -142,7 +160,9 @@
           "en": "NovaDigital 6 Gang - Switch 4",
           "es": "NovaDigital 6 canales - Interruptor 4",
           "it": "NovaDigital 6 canali - Interruttore 4",
-          "de": "NovaDigital 6-fach - Schalter 4"
+          "de": "NovaDigital 6-fach - Schalter 4",
+          "no": "NovaDigital 6-kanals - Bryter 4",
+          "ko": "NovaDigital 6구 - 스위치 4"
         },
         "energy": {
           "approximation": {
@@ -158,13 +178,17 @@
               "en": "Connected Switches",
               "es": "Interruptores conectados",
               "it": "Interruttori collegati",
-              "de": "Verbundene Schalter"
+              "de": "Verbundene Schalter",
+              "no": "Tilkoblede brytere",
+              "ko": "연결된 스위치"
             },
             "hint": {
               "en": "Other switches sharing this physical board",
               "es": "Otros interruptores que comparten esta placa física",
               "it": "Altri interruttori che condividono questa scheda fisica",
-              "de": "Andere Schalter, die diese physische Platine teilen"
+              "de": "Andere Schalter, die diese physische Platine teilen",
+              "no": "Andre brytere på samme fysiske kretskort",
+              "ko": "같은 물리 보드를 공유하는 다른 스위치"
             },
             "value": "-"
           }
@@ -179,7 +203,9 @@
           "en": "NovaDigital 6 Gang - Switch 5",
           "es": "NovaDigital 6 canales - Interruptor 5",
           "it": "NovaDigital 6 canali - Interruttore 5",
-          "de": "NovaDigital 6-fach - Schalter 5"
+          "de": "NovaDigital 6-fach - Schalter 5",
+          "no": "NovaDigital 6-kanals - Bryter 5",
+          "ko": "NovaDigital 6구 - 스위치 5"
         },
         "energy": {
           "approximation": {
@@ -195,13 +221,17 @@
               "en": "Connected Switches",
               "es": "Interruptores conectados",
               "it": "Interruttori collegati",
-              "de": "Verbundene Schalter"
+              "de": "Verbundene Schalter",
+              "no": "Tilkoblede brytere",
+              "ko": "연결된 스위치"
             },
             "hint": {
               "en": "Other switches sharing this physical board",
               "es": "Otros interruptores que comparten esta placa física",
               "it": "Altri interruttori che condividono questa scheda fisica",
-              "de": "Andere Schalter, die diese physische Platine teilen"
+              "de": "Andere Schalter, die diese physische Platine teilen",
+              "no": "Andre brytere på samme fysiske kretskort",
+              "ko": "같은 물리 보드를 공유하는 다른 스위치"
             },
             "value": "-"
           }
@@ -216,7 +246,9 @@
           "en": "NovaDigital 6 Gang - Switch 6",
           "es": "NovaDigital 6 canales - Interruptor 6",
           "it": "NovaDigital 6 canali - Interruttore 6",
-          "de": "NovaDigital 6-fach - Schalter 6"
+          "de": "NovaDigital 6-fach - Schalter 6",
+          "no": "NovaDigital 6-kanals - Bryter 6",
+          "ko": "NovaDigital 6구 - 스위치 6"
         },
         "energy": {
           "approximation": {
@@ -232,13 +264,17 @@
               "en": "Connected Switches",
               "es": "Interruptores conectados",
               "it": "Interruttori collegati",
-              "de": "Verbundene Schalter"
+              "de": "Verbundene Schalter",
+              "no": "Tilkoblede brytere",
+              "ko": "연결된 스위치"
             },
             "hint": {
               "en": "Other switches sharing this physical board",
               "es": "Otros interruptores que comparten esta placa física",
               "it": "Altri interruttori che condividono questa scheda fisica",
-              "de": "Andere Schalter, die diese physische Platine teilen"
+              "de": "Andere Schalter, die diese physische Platine teilen",
+              "no": "Andre brytere på samme fysiske kretskort",
+              "ko": "같은 물리 보드를 공유하는 다른 스위치"
             },
             "value": "-"
           }
@@ -251,7 +287,9 @@
         "en": "Press and hold the setup button for 5 seconds until the LED starts blinking. Six device tiles will be created, one for each gang.",
         "es": "Mantén pulsado el botón de configuración durante 5 segundos hasta que el LED parpadee. Se crearán seis mosaicos, uno por grupo.",
         "it": "Tieni premuto il pulsante di configurazione per 5 secondi fino a quando il LED inizia a lampeggiare. Verranno creati sei riquadri, uno per ogni gruppo.",
-        "de": "Halte die Setup-Taste 5 Sekunden gedrückt, bis die LED blinkt. Es werden sechs Kacheln erstellt, eine pro Gruppe."
+        "de": "Halte die Setup-Taste 5 Sekunden gedrückt, bis die LED blinkt. Es werden sechs Kacheln erstellt, eine pro Gruppe.",
+        "no": "Trykk og hold oppsettknappen inne i 5 sekunder til LED-en begynner å blinke. Seks enhetsfliser blir opprettet, én for hver kanal.",
+        "ko": "LED가 깜박이기 시작할 때까지 설정 버튼을 5초간 길게 누르세요. 각 구마다 하나씩, 기기 타일 6개가 생성됩니다."
       }
     }
   },
