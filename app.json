@@ -12,7 +12,12 @@
     "en": "NovaDigital"
   },
   "description": {
-    "en": "Wall switches (1-6 gang) and smart plugs for NovaDigital Zigbee devices."
+    "en": "Wall switches (1-6 gang) and smart plugs for NovaDigital Zigbee devices.",
+    "es": "Interruptores de pared (1 a 6 canales) y enchufes inteligentes para dispositivos NovaDigital Zigbee.",
+    "it": "Interruttori a muro (da 1 a 6 canali) e prese intelligenti per dispositivi NovaDigital Zigbee.",
+    "de": "Wandschalter (1- bis 6-fach) und Smart Plugs für NovaDigital-Zigbee-Geräte.",
+    "no": "Veggbrytere (1–6 kanaler) og smartplugger for NovaDigital Zigbee-enheter.",
+    "ko": "NovaDigital Zigbee 기기용 벽면 스위치(1~6구) 및 스마트 플러그."
   },
   "category": [
     "appliances"
@@ -764,7 +769,7 @@
         "es": "Interruptor NovaDigital 1 canal",
         "it": "Interruttore NovaDigital 1 canale",
         "de": "NovaDigital Schalter 1-fach",
-        "no": "NovaDigital bryter 1-kanals",
+        "no": "NovaDigital 1-kanals bryter",
         "ko": "NovaDigital 스위치 1구"
       },
       "class": "socket",
@@ -1090,7 +1095,7 @@
         "es": "Interruptor NovaDigital 2 canales",
         "it": "Interruttore NovaDigital 2 canali",
         "de": "NovaDigital Schalter 2-fach",
-        "no": "NovaDigital bryter 2-kanals",
+        "no": "NovaDigital 2-kanals bryter",
         "ko": "NovaDigital 스위치 2구"
       },
       "class": "socket",
@@ -1500,7 +1505,7 @@
               "es": "NovaDigital 2 canales - Interruptor 2",
               "it": "NovaDigital 2 canali - Interruttore 2",
               "de": "NovaDigital 2-fach - Schalter 2",
-              "no": "NovaDigital 2-kanals - Bryter 2",
+              "no": "NovaDigital 2 kanaler - Bryter 2",
               "ko": "NovaDigital 2구 - 스위치 2"
             },
             "energy": {
@@ -1660,7 +1665,7 @@
         "es": "Interruptor NovaDigital 2 canales Touch",
         "it": "Interruttore NovaDigital 2 canali Touch",
         "de": "NovaDigital Schalter 2-fach Touch",
-        "no": "NovaDigital bryter 2-kanals berøring",
+        "no": "NovaDigital 2-kanals berøringsbryter",
         "ko": "NovaDigital 스위치 2구 터치"
       },
       "class": "socket",
@@ -2069,7 +2074,7 @@
               "es": "NovaDigital 2 canales - Interruptor 2",
               "it": "NovaDigital 2 canali - Interruttore 2",
               "de": "NovaDigital 2-fach - Schalter 2",
-              "no": "NovaDigital 2-kanals - Bryter 2",
+              "no": "NovaDigital 2 kanaler - Bryter 2",
               "ko": "NovaDigital 2구 - 스위치 2"
             },
             "energy": {
@@ -2229,7 +2234,7 @@
         "es": "Interruptor NovaDigital 3 canales",
         "it": "Interruttore NovaDigital 3 canali",
         "de": "NovaDigital Schalter 3-fach",
-        "no": "NovaDigital bryter 3-kanals",
+        "no": "NovaDigital 3-kanals bryter",
         "ko": "NovaDigital 스위치 3구"
       },
       "class": "socket",
@@ -2772,7 +2777,7 @@
               "es": "NovaDigital 3 canales - Interruptor 2",
               "it": "NovaDigital 3 canali - Interruttore 2",
               "de": "NovaDigital 3-fach - Schalter 2",
-              "no": "NovaDigital 3-kanals - Bryter 2",
+              "no": "NovaDigital 3 kanaler - Bryter 2",
               "ko": "NovaDigital 3구 - 스위치 2"
             },
             "energy": {
@@ -2921,7 +2926,7 @@
               "es": "NovaDigital 3 canales - Interruptor 3",
               "it": "NovaDigital 3 canali - Interruttore 3",
               "de": "NovaDigital 3-fach - Schalter 3",
-              "no": "NovaDigital 3-kanals - Bryter 3",
+              "no": "NovaDigital 3 kanaler - Bryter 3",
               "ko": "NovaDigital 3구 - 스위치 3"
             },
             "energy": {
@@ -3081,7 +3086,7 @@
         "es": "Interruptor NovaDigital 3 canales Tuya",
         "it": "Interruttore NovaDigital 3 canali Tuya",
         "de": "NovaDigital Schalter 3-fach Tuya",
-        "no": "NovaDigital bryter 3-kanals Tuya",
+        "no": "NovaDigital 3-kanals bryter Tuya",
         "ko": "NovaDigital 스위치 3구 Tuya"
       },
       "class": "socket",
@@ -3310,7 +3315,7 @@
               "es": "NovaDigital 3 canales Tuya - Interruptor 2",
               "it": "NovaDigital 3 canali Tuya - Interruttore 2",
               "de": "NovaDigital 3-fach Tuya - Schalter 2",
-              "no": "NovaDigital 3-kanals Tuya - Bryter 2",
+              "no": "NovaDigital 3 kanaler Tuya - Bryter 2",
               "ko": "NovaDigital 3구 Tuya - 스위치 2"
             },
             "energy": {
@@ -3353,7 +3358,7 @@
               "es": "NovaDigital 3 canales Tuya - Interruptor 3",
               "it": "NovaDigital 3 canali Tuya - Interruttore 3",
               "de": "NovaDigital 3-fach Tuya - Schalter 3",
-              "no": "NovaDigital 3-kanals Tuya - Bryter 3",
+              "no": "NovaDigital 3 kanaler Tuya - Bryter 3",
               "ko": "NovaDigital 3구 Tuya - 스위치 3"
             },
             "energy": {
@@ -3418,7 +3423,7 @@
         "es": "Interruptor NovaDigital 4 canales",
         "it": "Interruttore NovaDigital 4 canali",
         "de": "NovaDigital Schalter 4-fach",
-        "no": "NovaDigital bryter 4-kanals",
+        "no": "NovaDigital 4-kanals bryter",
         "ko": "NovaDigital 스위치 4구"
       },
       "class": "socket",
@@ -3579,7 +3584,7 @@
               "es": "NovaDigital 4 canales - Interruptor 2",
               "it": "NovaDigital 4 canali - Interruttore 2",
               "de": "NovaDigital 4-fach - Schalter 2",
-              "no": "NovaDigital 4-kanals - Bryter 2",
+              "no": "NovaDigital 4 kanaler - Bryter 2",
               "ko": "NovaDigital 4구 - 스위치 2"
             },
             "energy": {
@@ -3622,7 +3627,7 @@
               "es": "NovaDigital 4 canales - Interruptor 3",
               "it": "NovaDigital 4 canali - Interruttore 3",
               "de": "NovaDigital 4-fach - Schalter 3",
-              "no": "NovaDigital 4-kanals - Bryter 3",
+              "no": "NovaDigital 4 kanaler - Bryter 3",
               "ko": "NovaDigital 4구 - 스위치 3"
             },
             "energy": {
@@ -3665,7 +3670,7 @@
               "es": "NovaDigital 4 canales - Interruptor 4",
               "it": "NovaDigital 4 canali - Interruttore 4",
               "de": "NovaDigital 4-fach - Schalter 4",
-              "no": "NovaDigital 4-kanals - Bryter 4",
+              "no": "NovaDigital 4 kanaler - Bryter 4",
               "ko": "NovaDigital 4구 - 스위치 4"
             },
             "energy": {
@@ -3727,10 +3732,10 @@
       "id": "novadigital_switch_4_gang_zcl",
       "name": {
         "en": "NovaDigital Switch 4 Gang ZCL",
-        "es": "Interruptor NovaDigital 4 canales ZCL ZCL",
-        "it": "Interruttore NovaDigital 4 canali",
-        "de": "NovaDigital Schalter 4-fach",
-        "no": "NovaDigital bryter 4-kanals ZCL",
+        "es": "Interruptor NovaDigital 4 canales ZCL",
+        "it": "Interruttore NovaDigital 4 canali ZCL",
+        "de": "NovaDigital Schalter 4-fach ZCL",
+        "no": "NovaDigital 4-kanals bryter ZCL",
         "ko": "NovaDigital 스위치 4구 ZCL"
       },
       "class": "socket",
@@ -4336,9 +4341,9 @@
             "name": {
               "en": "NovaDigital 4 Gang ZCL - Switch 2",
               "es": "NovaDigital 4 canales ZCL - Interruptor 2",
-              "it": "NovaDigital 4 canali - Interruttore 2",
-              "de": "NovaDigital 4-fach - Schalter 2",
-              "no": "NovaDigital 4-kanals ZCL - Bryter 2",
+              "it": "NovaDigital 4 canali ZCL - Interruttore 2",
+              "de": "NovaDigital 4-fach ZCL - Schalter 2",
+              "no": "NovaDigital 4 kanaler ZCL - Bryter 2",
               "ko": "NovaDigital 4구 ZCL - 스위치 2"
             },
             "energy": {
@@ -4485,9 +4490,9 @@
             "name": {
               "en": "NovaDigital 4 Gang ZCL - Switch 3",
               "es": "NovaDigital 4 canales ZCL - Interruptor 3",
-              "it": "NovaDigital 4 canali - Interruttore 3",
-              "de": "NovaDigital 4-fach - Schalter 3",
-              "no": "NovaDigital 4-kanals ZCL - Bryter 3",
+              "it": "NovaDigital 4 canali ZCL - Interruttore 3",
+              "de": "NovaDigital 4-fach ZCL - Schalter 3",
+              "no": "NovaDigital 4 kanaler ZCL - Bryter 3",
               "ko": "NovaDigital 4구 ZCL - 스위치 3"
             },
             "energy": {
@@ -4634,9 +4639,9 @@
             "name": {
               "en": "NovaDigital 4 Gang ZCL - Switch 4",
               "es": "NovaDigital 4 canales ZCL - Interruptor 4",
-              "it": "NovaDigital 4 canali - Interruttore 4",
-              "de": "NovaDigital 4-fach - Schalter 4",
-              "no": "NovaDigital 4-kanals ZCL - Bryter 4",
+              "it": "NovaDigital 4 canali ZCL - Interruttore 4",
+              "de": "NovaDigital 4-fach ZCL - Schalter 4",
+              "no": "NovaDigital 4 kanaler ZCL - Bryter 4",
               "ko": "NovaDigital 4구 ZCL - 스위치 4"
             },
             "energy": {
@@ -4796,7 +4801,7 @@
         "es": "Interruptor de pared NovaDigital 6 canales",
         "it": "Interruttore a muro NovaDigital 6 canali",
         "de": "NovaDigital Wandschalter 6-fach",
-        "no": "NovaDigital veggbryter 6-kanals",
+        "no": "NovaDigital 6-kanals veggbryter",
         "ko": "NovaDigital 벽 스위치 6구"
       },
       "class": "socket",
@@ -4879,7 +4884,7 @@
               "es": "NovaDigital 6 canales - Interruptor 2",
               "it": "NovaDigital 6 canali - Interruttore 2",
               "de": "NovaDigital 6-fach - Schalter 2",
-              "no": "NovaDigital 6-kanals - Bryter 2",
+              "no": "NovaDigital 6 kanaler - Bryter 2",
               "ko": "NovaDigital 6구 - 스위치 2"
             },
             "energy": {
@@ -4922,7 +4927,7 @@
               "es": "NovaDigital 6 canales - Interruptor 3",
               "it": "NovaDigital 6 canali - Interruttore 3",
               "de": "NovaDigital 6-fach - Schalter 3",
-              "no": "NovaDigital 6-kanals - Bryter 3",
+              "no": "NovaDigital 6 kanaler - Bryter 3",
               "ko": "NovaDigital 6구 - 스위치 3"
             },
             "energy": {
@@ -4965,7 +4970,7 @@
               "es": "NovaDigital 6 canales - Interruptor 4",
               "it": "NovaDigital 6 canali - Interruttore 4",
               "de": "NovaDigital 6-fach - Schalter 4",
-              "no": "NovaDigital 6-kanals - Bryter 4",
+              "no": "NovaDigital 6 kanaler - Bryter 4",
               "ko": "NovaDigital 6구 - 스위치 4"
             },
             "energy": {
@@ -5008,7 +5013,7 @@
               "es": "NovaDigital 6 canales - Interruptor 5",
               "it": "NovaDigital 6 canali - Interruttore 5",
               "de": "NovaDigital 6-fach - Schalter 5",
-              "no": "NovaDigital 6-kanals - Bryter 5",
+              "no": "NovaDigital 6 kanaler - Bryter 5",
               "ko": "NovaDigital 6구 - 스위치 5"
             },
             "energy": {
@@ -5051,7 +5056,7 @@
               "es": "NovaDigital 6 canales - Interruptor 6",
               "it": "NovaDigital 6 canali - Interruttore 6",
               "de": "NovaDigital 6-fach - Schalter 6",
-              "no": "NovaDigital 6-kanals - Bryter 6",
+              "no": "NovaDigital 6 kanaler - Bryter 6",
               "ko": "NovaDigital 6구 - 스위치 6"
             },
             "energy": {
@@ -5138,7 +5143,7 @@
             "es": "Restablecer contador de energía",
             "it": "Azzera contatore energia",
             "no": "Nullstill energimåler",
-            "ko": "에너지 재설정"
+            "ko": "에너지 미터 재설정"
           },
           "desc": {
             "en": "Zeroes the energy total shown by Homey. The device's own lifetime counter is not affected — Homey remembers the current value and subtracts it from future readings.",
@@ -5533,7 +5538,7 @@
             "es": "Restablecer contador de energía",
             "it": "Azzera contatore energia",
             "no": "Nullstill energimåler",
-            "ko": "에너지 재설정"
+            "ko": "에너지 미터 재설정"
           },
           "desc": {
             "en": "Zeroes the energy total shown by Homey. The device's own lifetime counter is not affected — Homey remembers the current value and subtracts it from future readings.",
@@ -5892,7 +5897,7 @@
             "es": "Restablecer contador de energía",
             "it": "Azzera contatore energia",
             "no": "Nullstill energimåler",
-            "ko": "에너지 재설정"
+            "ko": "에너지 미터 재설정"
           },
           "desc": {
             "en": "Zeroes the energy total shown by Homey. The device's own lifetime counter is not affected (this firmware doesn't support a hardware reset) — Homey remembers the current value and subtracts it from future readings.",

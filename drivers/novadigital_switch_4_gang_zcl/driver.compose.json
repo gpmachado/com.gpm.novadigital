@@ -2,10 +2,10 @@
   "id": "novadigital_switch_4_gang_zcl",
   "name": {
     "en": "NovaDigital Switch 4 Gang ZCL",
-    "es": "Interruptor NovaDigital 4 canales ZCL ZCL",
-    "it": "Interruttore NovaDigital 4 canali",
-    "de": "NovaDigital Schalter 4-fach",
-    "no": "NovaDigital bryter 4-kanals ZCL",
+    "es": "Interruptor NovaDigital 4 canales ZCL",
+    "it": "Interruttore NovaDigital 4 canali ZCL",
+    "de": "NovaDigital Schalter 4-fach ZCL",
+    "no": "NovaDigital 4-kanals bryter ZCL",
     "ko": "NovaDigital 스위치 4구 ZCL"
   },
   "class": "socket",
@@ -148,9 +148,9 @@
         "name": {
           "en": "NovaDigital 4 Gang ZCL - Switch 2",
           "es": "NovaDigital 4 canales ZCL - Interruptor 2",
-          "it": "NovaDigital 4 canali - Interruttore 2",
-          "de": "NovaDigital 4-fach - Schalter 2",
-          "no": "NovaDigital 4-kanals ZCL - Bryter 2",
+          "it": "NovaDigital 4 canali ZCL - Interruttore 2",
+          "de": "NovaDigital 4-fach ZCL - Schalter 2",
+          "no": "NovaDigital 4 kanaler ZCL - Bryter 2",
           "ko": "NovaDigital 4구 ZCL - 스위치 2"
         },
         "energy": {
@@ -185,9 +185,9 @@
         "name": {
           "en": "NovaDigital 4 Gang ZCL - Switch 3",
           "es": "NovaDigital 4 canales ZCL - Interruptor 3",
-          "it": "NovaDigital 4 canali - Interruttore 3",
-          "de": "NovaDigital 4-fach - Schalter 3",
-          "no": "NovaDigital 4-kanals ZCL - Bryter 3",
+          "it": "NovaDigital 4 canali ZCL - Interruttore 3",
+          "de": "NovaDigital 4-fach ZCL - Schalter 3",
+          "no": "NovaDigital 4 kanaler ZCL - Bryter 3",
           "ko": "NovaDigital 4구 ZCL - 스위치 3"
         },
         "energy": {
@@ -222,9 +222,9 @@
         "name": {
           "en": "NovaDigital 4 Gang ZCL - Switch 4",
           "es": "NovaDigital 4 canales ZCL - Interruptor 4",
-          "it": "NovaDigital 4 canali - Interruttore 4",
-          "de": "NovaDigital 4-fach - Schalter 4",
-          "no": "NovaDigital 4-kanals ZCL - Bryter 4",
+          "it": "NovaDigital 4 canali ZCL - Interruttore 4",
+          "de": "NovaDigital 4-fach ZCL - Schalter 4",
+          "no": "NovaDigital 4 kanaler ZCL - Bryter 4",
           "ko": "NovaDigital 4구 ZCL - 스위치 4"
         },
         "energy": {

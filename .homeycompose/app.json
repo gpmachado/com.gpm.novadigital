@@ -11,7 +11,12 @@
     "en": "NovaDigital"
   },
   "description": {
-    "en": "Wall switches (1-6 gang) and smart plugs for NovaDigital Zigbee devices."
+    "en": "Wall switches (1-6 gang) and smart plugs for NovaDigital Zigbee devices.",
+    "es": "Interruptores de pared (1 a 6 canales) y enchufes inteligentes para dispositivos NovaDigital Zigbee.",
+    "it": "Interruttori a muro (da 1 a 6 canali) e prese intelligenti per dispositivi NovaDigital Zigbee.",
+    "de": "Wandschalter (1- bis 6-fach) und Smart Plugs für NovaDigital-Zigbee-Geräte.",
+    "no": "Veggbrytere (1–6 kanaler) og smartplugger for NovaDigital Zigbee-enheter.",
+    "ko": "NovaDigital Zigbee 기기용 벽면 스위치(1~6구) 및 스마트 플러그."
   },
   "category": [
     "appliances"

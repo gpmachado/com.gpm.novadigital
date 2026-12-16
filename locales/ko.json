@@ -11,7 +11,7 @@
     "most_active_current_hour": "가장 활발함 · 현재 시간",
     "waiting_for_data": "데이터 대기 중…",
     "sort_by": "정렬 기준",
-    "sort_name": "이름 A–Z",
+    "sort_name": "이름순",
     "sort_24h": "메시지 많은 순 · 24시간",
     "sort_current_hour": "메시지 많은 순 · 현재 시간",
     "sort_previous_hour": "메시지 많은 순 · 이전 시간",
@@ -21,7 +21,7 @@
     "previous_hour": "이전 시간",
     "last_message": "마지막 메시지",
     "loading": "통계 불러오는 중…",
-    "footnote": "“프레임”은 원시 Zigbee 메시지입니다. “활동”은 절전 센서의 명시적 콜백을 나타냅니다. 데이터는 메모리에 보관되며 앱을 다시 시작하면 초기화됩니다.",
+    "footnote": "“프레임”은 원시 Zigbee 메시지입니다. 데이터는 메모리에 보관되며 앱을 다시 시작하면 초기화됩니다.",
     "no_devices": "활성화된 모니터링 기기가 없습니다.",
     "frames": "프레임",
     "activity": "활동",
@@ -47,6 +47,6 @@
     "availability_switch": "가용성 추적",
     "availability_switch_hint": "끄면 시간 초과로 기기가 사용 불가로 표시되지 않습니다 - 트래픽 및 재연결 통계는 계속 기록되며, 현재 사용 불가인 기기는 즉시 복구됩니다.",
     "availability_switch_failed": "변경 실패:",
-    "availability_switch_partial_restore": "꺼졌지만 {n}개 기기를 즉시 복구할 수 없었습니다 - 곧 자동으로 따라잡을 것입니다."
+    "availability_switch_partial_restore": "꺼졌지만 {n}개 기기를 즉시 복구할 수 없었습니다 - 곧 자동으로 복구될 것입니다."
   }
 }

@@ -21,7 +21,7 @@
     "previous_hour": "Forrige time",
     "last_message": "Siste melding",
     "loading": "Laster statistikk…",
-    "footnote": "«Rammer» er rå Zigbee-meldinger. «Aktivitet» er eksplisitte tilbakekall fra sovende sensorer. Dataene holdes i minnet og starter på nytt når appen startes på nytt.",
+    "footnote": "«Rammer» er rå Zigbee-meldinger. Dataene holdes i minnet og starter på nytt når appen startes på nytt.",
     "no_devices": "Ingen overvåkede enheter er aktive.",
     "frames": "rammer",
     "activity": "aktivitet",

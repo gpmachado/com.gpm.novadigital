@@ -21,7 +21,7 @@
     "previous_hour": "Previous hour",
     "last_message": "Last message",
     "loading": "Loading statistics…",
-    "footnote": "“Frames” are raw Zigbee messages. “Activity” represents explicit callbacks from sleepy sensors. Data is kept in memory and starts over when the app restarts.",
+    "footnote": "“Frames” are raw Zigbee messages. Data is kept in memory and starts over when the app restarts.",
     "no_devices": "No monitored devices are active.",
     "frames": "frames",
     "activity": "activity",

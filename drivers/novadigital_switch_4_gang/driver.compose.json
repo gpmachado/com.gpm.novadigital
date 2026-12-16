@@ -5,7 +5,7 @@
     "es": "Interruptor NovaDigital 4 canales",
     "it": "Interruttore NovaDigital 4 canali",
     "de": "NovaDigital Schalter 4-fach",
-    "no": "NovaDigital bryter 4-kanals",
+    "no": "NovaDigital 4-kanals bryter",
     "ko": "NovaDigital 스위치 4구"
   },
   "class": "socket",
@@ -166,7 +166,7 @@
           "es": "NovaDigital 4 canales - Interruptor 2",
           "it": "NovaDigital 4 canali - Interruttore 2",
           "de": "NovaDigital 4-fach - Schalter 2",
-          "no": "NovaDigital 4-kanals - Bryter 2",
+          "no": "NovaDigital 4 kanaler - Bryter 2",
           "ko": "NovaDigital 4구 - 스위치 2"
         },
         "energy": {
@@ -209,7 +209,7 @@
           "es": "NovaDigital 4 canales - Interruptor 3",
           "it": "NovaDigital 4 canali - Interruttore 3",
           "de": "NovaDigital 4-fach - Schalter 3",
-          "no": "NovaDigital 4-kanals - Bryter 3",
+          "no": "NovaDigital 4 kanaler - Bryter 3",
           "ko": "NovaDigital 4구 - 스위치 3"
         },
         "energy": {
@@ -252,7 +252,7 @@
           "es": "NovaDigital 4 canales - Interruptor 4",
           "it": "NovaDigital 4 canali - Interruttore 4",
           "de": "NovaDigital 4-fach - Schalter 4",
-          "no": "NovaDigital 4-kanals - Bryter 4",
+          "no": "NovaDigital 4 kanaler - Bryter 4",
           "ko": "NovaDigital 4구 - 스위치 4"
         },
         "energy": {

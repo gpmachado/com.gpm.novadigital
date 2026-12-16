@@ -5,7 +5,7 @@
     "es": "Interruptor de pared NovaDigital 6 canales",
     "it": "Interruttore a muro NovaDigital 6 canali",
     "de": "NovaDigital Wandschalter 6-fach",
-    "no": "NovaDigital veggbryter 6-kanals",
+    "no": "NovaDigital 6-kanals veggbryter",
     "ko": "NovaDigital 벽 스위치 6구"
   },
   "class": "socket",
@@ -75,7 +75,7 @@
           "es": "NovaDigital 6 canales - Interruptor 2",
           "it": "NovaDigital 6 canali - Interruttore 2",
           "de": "NovaDigital 6-fach - Schalter 2",
-          "no": "NovaDigital 6-kanals - Bryter 2",
+          "no": "NovaDigital 6 kanaler - Bryter 2",
           "ko": "NovaDigital 6구 - 스위치 2"
         },
         "energy": {
@@ -118,7 +118,7 @@
           "es": "NovaDigital 6 canales - Interruptor 3",
           "it": "NovaDigital 6 canali - Interruttore 3",
           "de": "NovaDigital 6-fach - Schalter 3",
-          "no": "NovaDigital 6-kanals - Bryter 3",
+          "no": "NovaDigital 6 kanaler - Bryter 3",
           "ko": "NovaDigital 6구 - 스위치 3"
         },
         "energy": {
@@ -161,7 +161,7 @@
           "es": "NovaDigital 6 canales - Interruptor 4",
           "it": "NovaDigital 6 canali - Interruttore 4",
           "de": "NovaDigital 6-fach - Schalter 4",
-          "no": "NovaDigital 6-kanals - Bryter 4",
+          "no": "NovaDigital 6 kanaler - Bryter 4",
           "ko": "NovaDigital 6구 - 스위치 4"
         },
         "energy": {
@@ -204,7 +204,7 @@
           "es": "NovaDigital 6 canales - Interruptor 5",
           "it": "NovaDigital 6 canali - Interruttore 5",
           "de": "NovaDigital 6-fach - Schalter 5",
-          "no": "NovaDigital 6-kanals - Bryter 5",
+          "no": "NovaDigital 6 kanaler - Bryter 5",
           "ko": "NovaDigital 6구 - 스위치 5"
         },
         "energy": {
@@ -247,7 +247,7 @@
           "es": "NovaDigital 6 canales - Interruptor 6",
           "it": "NovaDigital 6 canali - Interruttore 6",
           "de": "NovaDigital 6-fach - Schalter 6",
-          "no": "NovaDigital 6-kanals - Bryter 6",
+          "no": "NovaDigital 6 kanaler - Bryter 6",
           "ko": "NovaDigital 6구 - 스위치 6"
         },
         "energy": {

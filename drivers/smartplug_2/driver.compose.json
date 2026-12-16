@@ -27,7 +27,7 @@
         "es": "Restablecer contador de energía",
         "it": "Azzera contatore energia",
         "no": "Nullstill energimåler",
-        "ko": "에너지 재설정"
+        "ko": "에너지 미터 재설정"
       },
       "desc": {
         "en": "Zeroes the energy total shown by Homey. The device's own lifetime counter is not affected — Homey remembers the current value and subtracts it from future readings.",

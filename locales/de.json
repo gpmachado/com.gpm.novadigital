@@ -21,7 +21,7 @@
     "previous_hour": "Vorherige Stunde",
     "last_message": "Letzte Nachricht",
     "loading": "Statistik wird geladen…",
-    "footnote": "„Frames“ sind rohe Zigbee-Nachrichten. „Aktivität“ steht für explizite Rückmeldungen von schlafenden Sensoren. Daten werden im Arbeitsspeicher gehalten und beginnen neu, wenn die App neu startet.",
+    "footnote": "„Frames“ sind rohe Zigbee-Nachrichten. Daten werden im Arbeitsspeicher gehalten und beginnen neu, wenn die App neu startet.",
     "no_devices": "Keine überwachten Geräte sind aktiv.",
     "frames": "Frames",
     "activity": "Aktivität",
@@ -45,7 +45,7 @@
     "last_rejoin": "Letzte Wiederverbindung",
     "no_rejoins": "Noch keine Wiederverbindungen erfasst.",
     "availability_switch": "Verfügbarkeitsüberwachung",
-    "availability_switch_hint": "Wenn deaktiviert, werden Geräte nie wegen Zeitüberschreitung als nicht verfügbar markiert – Traffic- und Rejoin-Statistiken werden weiter erfasst, und derzeit nicht verfügbare Geräte werden sofort wiederhergestellt.",
+    "availability_switch_hint": "Wenn deaktiviert, werden Geräte nie wegen Zeitüberschreitung als nicht verfügbar markiert – Statistiken zu Datenverkehr und Wiederverbindungen werden weiter erfasst, und derzeit nicht verfügbare Geräte werden sofort wiederhergestellt.",
     "availability_switch_failed": "Änderung fehlgeschlagen:",
     "availability_switch_partial_restore": "Deaktiviert, aber {n} Gerät(e) konnten nicht sofort wiederhergestellt werden – sie sollten bald von selbst aufholen."
   }

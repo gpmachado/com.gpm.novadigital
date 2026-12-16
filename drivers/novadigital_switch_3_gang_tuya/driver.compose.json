@@ -5,7 +5,7 @@
     "es": "Interruptor NovaDigital 3 canales Tuya",
     "it": "Interruttore NovaDigital 3 canali Tuya",
     "de": "NovaDigital Schalter 3-fach Tuya",
-    "no": "NovaDigital bryter 3-kanals Tuya",
+    "no": "NovaDigital 3-kanals bryter Tuya",
     "ko": "NovaDigital 스위치 3구 Tuya"
   },
   "class": "socket",
@@ -234,7 +234,7 @@
           "es": "NovaDigital 3 canales Tuya - Interruptor 2",
           "it": "NovaDigital 3 canali Tuya - Interruttore 2",
           "de": "NovaDigital 3-fach Tuya - Schalter 2",
-          "no": "NovaDigital 3-kanals Tuya - Bryter 2",
+          "no": "NovaDigital 3 kanaler Tuya - Bryter 2",
           "ko": "NovaDigital 3구 Tuya - 스위치 2"
         },
         "energy": {
@@ -277,7 +277,7 @@
           "es": "NovaDigital 3 canales Tuya - Interruptor 3",
           "it": "NovaDigital 3 canali Tuya - Interruttore 3",
           "de": "NovaDigital 3-fach Tuya - Schalter 3",
-          "no": "NovaDigital 3-kanals Tuya - Bryter 3",
+          "no": "NovaDigital 3 kanaler Tuya - Bryter 3",
           "ko": "NovaDigital 3구 Tuya - 스위치 3"
         },
         "energy": {
